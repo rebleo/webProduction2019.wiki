@@ -31,7 +31,7 @@
   * Download + Install [Atom](http://www.atom.io) or [Sublime](https://www.sublimetext.com/) on yr machine. 
 
 * Writing:
-  * Write 2-5 paragraphs reflecting on Ways of Seeing or Understanding a Photograph or both. Access the sample HTML code from class [in the week00 "directory" here!](https://github.com/rebleo/webProduction2019/blob/master/week00/index.html). Inside the <body></body> tags - cut + paste your reflections. Take a screenshot of your raw HTML + [paste an image below]() before 6pm on Sunday September 8 at 6pm.
+  * Write 2-5 paragraphs reflecting on Ways of Seeing or Understanding a Photograph or both. Access the sample HTML code from class [in the week00 "directory" here!](https://github.com/rebleo/webProduction2019/blob/master/week00/index.html). Inside the <body></body> tags - cut + paste your reflections. Take a screenshot of your raw HTML + [paste an image of your work by your name below](https://github.com/rebleo/webProduction2019/wiki/Week-00#student-work) before 6pm on Sunday September 8 at 6pm.
 
 ###### Student Work:
 * [Rebecca]()
