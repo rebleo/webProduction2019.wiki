@@ -25,12 +25,13 @@
 
 
 ###### Assignment:
-* Reading:
+* Reading: (Watch) [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) + (Read) [Understanding a Photograph](http://oldobjectsnewideas.com/_reading/_bergerUnderstandingPhotograph.pdf) - John Berger
+* [Sharing](https://github.com/rebleo/webProduction2018/wiki/Week-01#homework): 
 * Technical:
   * Download + Install [Atom](http://www.atom.io) or [Sublime](https://www.sublimetext.com/) on yr machine. 
 
 * Writing:
-  * After reflecting on the reading. Remember to access sample code from class [in the week00 "directory" here!]().( Meditate on your experiences reading the written words vs. watching/listening to the video. Please keep in mind the dates these texts were composed. Post a screenshot to your diy blog entry [by yr name in the section below]() before 6pm on Sunday September 8 at 6pm.
+  * Write 2-5 paragraphs reflecting on Ways of Seeing or Understanding a Photograph or both. Access the sample HTML code from class [in the week00 "directory" here!](https://github.com/rebleo/webProduction2019/blob/master/week00/index.html). Inside the <body></body> tags - cut + paste your reflections. Take a screenshot of your raw HTML + [paste an image below]() before 6pm on Sunday September 8 at 6pm.
 
 ###### Student Work:
 * [Rebecca]()
