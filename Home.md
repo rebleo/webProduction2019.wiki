@@ -15,4 +15,4 @@ Intro to Web Production2 Fall 2019 wiki!
 * Haris 🦁
 * Kira
 * Christian
-* Shellan
+* Shellan 🌵 
