@@ -54,5 +54,5 @@
 * Haris
 * Kira
 * Christian
-* Shellan ^
+* Shellan 
 * Jessica
