@@ -8,7 +8,6 @@
 ***
 
 ##### Resources:
-* [YR F+M Website](https://fm.hunter.cuny.edu/resources/support/accessing-your-graduate-home-directory/)
 * [Github Student Developer Pack](https://education.github.com/pack)
 * [Markdown Syntax Editor](http://stackedit.io/)
 * HTML
