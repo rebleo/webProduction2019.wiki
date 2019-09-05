@@ -4,7 +4,7 @@ Intro to Web Production2 Fall 2019 wiki!
 * Cassandra
 * Andy
 * Nia
-* Esmeralda
+* Esmeralda 💰
 * Camilla
 * Vivek
 * Christopher
