@@ -9,7 +9,7 @@ Intro to Web Production2 Fall 2019 wiki!
 * Vivek
 * Christopher
 * Eduardo
-* Doris
+* Doris👌 😹 👌
 * Marc
 * Sarah 👾 
 * Haris 🦁
