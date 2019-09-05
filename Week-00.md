@@ -4,7 +4,6 @@
 * Intro to Course + Syllabus
 * Intro to the WWW + the WebDev Workflow Tools
 * Set up: GitHub, Markdown + the Class Wiki
-* HTML in a minute
 * Demo: how to do this week's hw
 
 ***
