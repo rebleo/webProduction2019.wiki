@@ -1,6 +1,7 @@
 #### Week 1 - Thursday September 5
 ###### In Class:
-* Intro to Course + Class Participants
+* Intro Class Participants
+* Intro to Course + Syllabus
 * Intro to the WWW + the WebDev Workflow Tools
 * Set up: GitHub, Markdown + the Class Wiki
 * HTML in a minute
