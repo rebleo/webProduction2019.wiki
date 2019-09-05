@@ -31,8 +31,8 @@
 5. Access the sample HTML code from the class  repository - [in the week00 "directory" here](https://github.com/rebleo/webProduction2019/blob/master/week00/index.html). Either download or cut + paste the HTML into your something.html file. 
 6. Inside the body tags - cut + paste your reflections from step 2. Use paragraph tags to separate your written paragraphs. Take a screenshot of your raw HTML in the text editor. 
 7. Upload your screenshot to literally anywhere on the web. Using the resulting [url](https://www.google.com/search?hl=en&q=url), post the image of your work [by your name below](https://github.com/rebleo/webProduction2019/wiki/Week-00#student-work) before 6pm on Sunday September 8 at 6pm.
-* bonus challenges: 
-1. add more HTML elements or CSS styling to your file. 
+** bonus challenges: **
+1. add more HTML elements and/or CSS styling to your file. 
 2. From your finder - drag your something.html file into the browser, take a screenshot + include it next to the image of your raw HTML
 3. In the example HTML - figure out a way to get that emoji to render to the <title> of the web page
 
