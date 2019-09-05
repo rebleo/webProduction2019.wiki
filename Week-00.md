@@ -28,7 +28,7 @@
 3. Download + Install [Atom](http://www.atom.io) or [Sublime](https://www.sublimetext.com/) on yr machine. 
 4. Open the text editor software you just downloaded + installed. Create a new file + name it: something.html
 5. Access the sample HTML code from the class  repository - [in the week00 "directory" here](https://github.com/rebleo/webProduction2019/blob/master/week00/index.html). Either download or cut + paste the HTML into your something.html file. 
-6. Inside the body tags - cut + paste your reflections. Use paragraph tags to separate your written paragraphs. Take a screenshot of your raw HTML in the text editor. [Paste an image of your work by your name below](https://github.com/rebleo/webProduction2019/wiki/Week-00#student-work) before 6pm on Sunday September 8 at 6pm.
+6. Inside the body tags - cut + paste your reflections from step 2. Use paragraph tags to separate your written paragraphs. Take a screenshot of your raw HTML in the text editor. [Paste an image of your work by your name below](https://github.com/rebleo/webProduction2019/wiki/Week-00#student-work) before 6pm on Sunday September 8 at 6pm.
 * bonus challenges: 
 1. add more HTML elements or CSS styling to your file. 
 2. From your finder - drag your something.html file into the browser, take a screenshot + include it next to the image of your raw HTML
