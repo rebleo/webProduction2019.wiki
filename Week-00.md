@@ -23,7 +23,7 @@
 
 
 ###### Assignment:
-0. If you didn't get to it in class - create a Github username + email it to me. 
+0. If you didn't get to it in class - create a Github username + email it to me. Make sure to respond to my request to collaborate.
 1. Reading: (Watch) [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) + (Read) [Understanding a Photograph](http://oldobjectsnewideas.com/_reading/_bergerUnderstandingPhotograph.pdf) - John Berger
 2. In a word processing software you're comfortable with - write 2-5 paragraphs reflecting on Ways of Seeing AND Understanding a Photograph. 
 3. Download + Install [Atom](http://www.atom.io) or [Sublime](https://www.sublimetext.com/) on yr machine. 
