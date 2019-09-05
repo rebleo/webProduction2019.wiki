@@ -11,9 +11,8 @@ Intro to Web Production2 Fall 2019 wiki!
 * Eduardo
 * Doris
 * Marc
-* Sarah
+* Sarah 👾 
 * Haris 🦁
 * Kira
 * Christian
 * Shellan
-* Jessica 🦑
