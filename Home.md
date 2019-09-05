@@ -12,7 +12,7 @@ Intro to Web Production2 Fall 2019 wiki!
 * Doris
 * Marc
 * Sarah
-* Haris
+* Haris 🦁
 * Kira
 * Christian
 * Shellan
