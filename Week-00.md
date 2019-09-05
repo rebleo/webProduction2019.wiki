@@ -3,7 +3,7 @@
 * Intro to Course + Class Participants
 * Intro to the WWW
 * Intro to WebDev Workflow: Directory (File Path) Organization, Text Editor + the Browser
-* GitHub, Markdown + the Class Wiki
+* Set up: GitHub, Markdown + the Class Wiki
 * HTML in a minute
 * [Class 1 - Notes]() 
 
@@ -27,7 +27,7 @@
 ###### Assignment:
 * Reading:
 * Technical:
-  * Download + Install [Sublime txt editor](https://www.sublimetext.com/) on yr machine. 
+  * Download + Install [Atom](http://www.atom.io) or [Sublime](https://www.sublimetext.com/) on yr machine. 
 
 * Writing:
   * After reflecting on the reading. Remember to access sample code from class [in the week00 "directory" here!]().( Meditate on your experiences reading the written words vs. watching/listening to the video. Please keep in mind the dates these texts were composed. Post a screenshot to your diy blog entry [by yr name in the section below]() before 6pm on Sunday September 8 at 6pm.
