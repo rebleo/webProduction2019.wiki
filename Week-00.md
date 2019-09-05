@@ -25,7 +25,7 @@
 1. Reading: (Watch) [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) + (Read) [Understanding a Photograph](http://oldobjectsnewideas.com/_reading/_bergerUnderstandingPhotograph.pdf) - John Berger
 2. In a word processing software you're comfortable with - write 2-5 paragraphs reflecting on Ways of Seeing or Understanding a Photograph or both. 
 3. Download + Install [Atom](http://www.atom.io) or [Sublime](https://www.sublimetext.com/) on yr machine. 
-4. Open the text editor. Create a new file + name it: something.html 
+4. Open the text editor software you just downloaded + installed. Create a new file + name it: something.html
 5. Access the sample HTML code from the class  repository - [in the week00 "directory" here](https://github.com/rebleo/webProduction2019/blob/master/week00/index.html). Either download or cut + paste the HTML into your something.html file. 
 6. Inside the <body></body> tags - cut + paste your reflections (bonus: separate your paragraphs with <p> tags). Take a screenshot of your raw HTML in the text editor. [Paste an image of your work by your name below](https://github.com/rebleo/webProduction2019/wiki/Week-00#student-work) before 6pm on Sunday September 8 at 6pm.
 * bonus challenges: 
