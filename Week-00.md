@@ -4,7 +4,6 @@
 * Intro to the WWW + the WebDev Workflow Tools
 * Set up: GitHub, Markdown + the Class Wiki
 * HTML in a minute
-* [Class 1 - Notes]() 
 
 ***
 
