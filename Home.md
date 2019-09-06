@@ -1,7 +1,7 @@
 Intro to Web Production2 Fall 2019 wiki!
 
 * Anthony
-* Cassandra
+* Cassandra :smile: 
 * Andy
 * Nia 
 * Esmeralda 💰
