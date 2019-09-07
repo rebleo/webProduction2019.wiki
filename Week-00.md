@@ -44,7 +44,7 @@
 * Cassandra
 * Andy
 * Nia
-* Esmeralda
+* Esmeralda [My Reflection](https://drive.google.com/file/d/1swCnEI63YwOyYXL9m4x0kxL8XaezeAQm/view?usp=sharing)
 * Camilla
 * Vivek
 * Christopher
