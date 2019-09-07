@@ -3,14 +3,14 @@ Intro to Web Production2 Fall 2019 wiki!
 * Anthony
 * Cassandra :smile: 
 * Andy
-* Nia 
+* Nia 🤩💚
 * Esmeralda 💰
 * Camilla
 * Vivek
 * Christopher🎮
 * Eduardo
 * Doris👌 😹 👌
-* Marc 👍
+* Marc 👍🤫💚
 * Sarah 👾 
 * Haris 🦁
 * Kira
