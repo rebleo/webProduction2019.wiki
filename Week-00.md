@@ -51,7 +51,7 @@
 * Eduardo
 * Doris
 * Marc
-* Sarah [Reflection](https://drive.google.com/open?id=1Pm3UjxSQ2jmC4qcH8vUFoOuF1R4u-tSv) 
+* Sarah [Reflection](https://drive.google.com/open?id=1Pm3UjxSQ2jmC4qcH8vUFoOuF1R4u-tSv) [What it looks like on Chrome](https://drive.google.com/open?id=1BV3oNJgfohBYHmy6J6R_onawOA1jua6s)
 * Haris
 * Kira
 * Christian
