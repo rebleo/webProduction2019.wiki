@@ -38,7 +38,6 @@
 
 
 ###### Student Work:
-* Rebecca - ![](http://oldobjectsnewideas.com/reb.jpg)
 * Rebecca - [My great project](https://twitter.com/rebeccaleopold/status/1169642845931745280)
 * Anthony
 * Cassandra [Reflection](https://twitter.com/CassReadsComix/status/1170546946723012608)
