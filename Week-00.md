@@ -41,7 +41,7 @@
 * Rebecca - ![](http://oldobjectsnewideas.com/reb.jpg)
 * Rebecca - [My great project](https://twitter.com/rebeccaleopold/status/1169642845931745280)
 * Anthony
-* Cassandra- ![My Reflection](https://twitter.com/CassReadsComix/status/1170546946723012608/photo/1)
+* Cassandra ![Reflection](https://twitter.com/CassReadsComix/status/1170546946723012608)
 * Andy
 * Nia
 * Esmeralda [My Reflection](https://drive.google.com/file/d/1swCnEI63YwOyYXL9m4x0kxL8XaezeAQm/view?usp=sharing)
