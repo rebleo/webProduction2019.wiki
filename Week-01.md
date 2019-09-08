@@ -1,5 +1,6 @@
 #### Week 2 - Monday September 9
 ###### In Class:
+* Attendance
 * Discuss Ways of Seeing Responses
 * Intro to Unix + the Command Line
   * [Clean the Fridge Exercise](https://fm.hunter.cuny.edu/~leopoldr/Fall2019/week02/)
