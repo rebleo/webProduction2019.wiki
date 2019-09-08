@@ -9,6 +9,9 @@
 ***
 
 ##### Resources:
+* HTML
+  * [MDN Intro to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
+  * [MDN - Media Elements w/ HTML](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
 
 
 
