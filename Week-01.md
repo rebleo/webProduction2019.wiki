@@ -5,7 +5,7 @@
 * Intro to Unix + the Command Line
   * [Clean the Fridge Exercise](https://fm.hunter.cuny.edu/~leopoldr/Fall2019/week02/)
 * Authoring + Organizing HTML + CSS Documents
-* WebDev Workflow: Text Editor, Running a Local Server + Live Editing in the Browser
+* Demo WebDev Workflow: Text Editor, Running a Local Server + Live Editing in the Browser
 * Running a Local HTTP Server w/ Python
 
 ***
