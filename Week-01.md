@@ -15,9 +15,9 @@
   * [MDN Intro to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
   * [MDN - Media Elements w/ HTML](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
   * [Lynda HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html):
-  1. 4 - Structuring Content
-  2. 5 - Creating Links
-  3. 6 - Creating Lists 
+    1. 4 - Structuring Content
+    2. 5 - Creating Links
+    3. 6 - Creating Lists 
 
 * CSS
   * [Lynda CSS Essential Training](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-1/569190-2.html):
