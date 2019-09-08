@@ -1,6 +1,10 @@
 #### Week 2 - Monday September 9
 ###### In Class:
-* 
+* Discuss Ways of Seeing Responses
+* Intro to Unix + the Command Line
+* Authoring + Organizing HTML + CSS Documents
+* WebDev Workflow: Text Editor, Running a Local Server + Live Editing in the Browser
+* Running a Local HTTP Server w/ Python
 
 ***
 
