@@ -21,9 +21,9 @@
 
 * CSS
   * [Lynda CSS Essential Training](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-1/569190-2.html):
-  1. 1 - Getting Started
-  2. 2 - CSS Core
-  3. 3 - Typography
+    1. 1 - Getting Started
+    2. 2 - CSS Core
+    3. 3 - Typography
 
 
 
