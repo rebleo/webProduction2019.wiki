@@ -7,7 +7,7 @@
 * Running a Local HTTP Server w/ Python
 
 ***
-#####[Week 2 Resources](https://github.com/rebleo/webProduction2019/blob/master/week01/week01.md)
+##### [Week 2 Resources](https://github.com/rebleo/webProduction2019/blob/master/week01/week01.md)
 
 ***
 ###### Assignment:
