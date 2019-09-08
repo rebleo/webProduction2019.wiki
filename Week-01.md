@@ -32,12 +32,10 @@
     * [Menu List](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XUL/menulist)
     * [Option](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/option)
     * [Submit](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/submit)
-
   * [Lynda HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html):
     1. 4 - Structuring Content
     2. 5 - Creating Links
     3. 6 - Creating Lists 
-
 * CSS
   * [Lynda CSS Essential Training](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-1/569190-2.html):
     1. 1 - Getting Started
