@@ -1,6 +1,6 @@
 #### Week 3 - Monday September 16
 ###### In Class:
-* 
+* (re) Intro to CSS Styling
 * (re) Intro to Yr Film + Media Server
 * Uploading Websites to Yr server via an SFTP client
 
