@@ -10,7 +10,7 @@
 ##### Resources:
 * Unix
   * [Unix for Windows](https://www.lemoda.net/windows/windows2unix/windows2unix.html)
-
+* [What is a URL?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_URL)
 * HTML
   * [MDN Intro to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
   * [MDN Media Elements in HTL](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
@@ -26,7 +26,7 @@
     1. 4 - Structuring Content
     2. 5 - Creating Links
     3. 6 - Creating Lists 
-* [What is a URL?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_URL)
+
 * CSS
   * [Lynda CSS Essential Training](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-1/569190-2.html):
     1. 1 - Getting Started
