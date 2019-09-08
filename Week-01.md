@@ -7,7 +7,6 @@
 * Running a Local HTTP Server w/ Python
 
 ***
-
 ##### Resources:
 * Unix
   * [Unix for Windows](https://www.lemoda.net/windows/windows2unix/windows2unix.html)
@@ -18,15 +17,13 @@
     1. 4 - Structuring Content
     2. 5 - Creating Links
     3. 6 - Creating Lists 
-
 * CSS
   * [Lynda CSS Essential Training](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-1/569190-2.html):
     1. 1 - Getting Started
     2. 2 - CSS Core
     3. 3 - Typography
 
-
-
+***
 ###### Assignment:
 * Read:   
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
