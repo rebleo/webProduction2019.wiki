@@ -23,8 +23,6 @@
 * Take a screenshot of your raw code and how it looks running in the browser. Post a link to your work below before 6pm on Sunday September 15.
 
 
-On your blog - please reflect on the Bush, Greenberg + Berners Lee texts. Post a link to your blog entry by yr name in the section below before 6pm on Sunday February 10
-
 ###### Student Work:
 * [Rebecca]()
 * Anthony
