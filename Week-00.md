@@ -56,4 +56,4 @@
 * Kira
 * Christian [Reflect](https://drive.google.com/file/d/1q65fCnC1KZxkhF9bSVKFuqleEQbro81L/view) [Chrome Preview](https://drive.google.com/open?id=1hey4hE9YNmRJwf-17vQ1n3Bpf3y9whJo)
 * Shellan [Reflection](https://drive.google.com/file/d/1TVxzKQ4X6kmBPGQ7AjCrVhymmQADMviG/view?usp=sharing)
-* Jessica [Reflection](https://drive.google.com/file/d/1VBewrPpZY28BTok6zUTUfwdJvBrAQENi/view)
+* Jessica [Reflection](https://drive.google.com/file/d/1VBewrPpZY28BTok6zUTUfwdJvBrAQENi/view?usp=sharing)
