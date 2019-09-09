@@ -2,7 +2,7 @@
 ###### In Class:
 * Review: Demo WebDev Workflow: Text Editor, Running a Local Server + Live Editing in the Browser
 * Review: Running a Local HTTP Server w/ Python
-* Relative URLS
+* HTML: Relative + Media Elements
 * (re) Intro to CSS Styling
 * (re) Intro to Yr Film + Media Server
 * Uploading Websites to Yr server via an SFTP client
