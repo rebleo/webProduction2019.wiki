@@ -22,7 +22,9 @@
 * Copy your HTML document from last week's hw, create a new one + add in your response to the reading. Add at least **five ** HTML elements not represented by last week's sample html. Two must be HTML 5 elements. 
 * Add any CSS styling + positioning you already know.  Change the color, font, headers, positioning. Make it unique to your taste.
 * Using a local HTTP Server, get your code running in the browser.
-* Take a screenshot of your raw code and a second of how it looks running in the browser. Post a link to your work [below](https://github.com/rebleo/webProduction2019/wiki/Week-01#student-work) before 6pm on Sunday September 15.
+* If not, take a screenshot of your raw code and a second of how it looks running in the browser. Post a link to your work [below](https://github.com/rebleo/webProduction2019/wiki/Week-01#student-work) before 6pm on Sunday September 15. 
+* If you are able to access your sites folder - host your "blog" at an appropriate url + post below. 
+
 
 
 ###### Student Work:
