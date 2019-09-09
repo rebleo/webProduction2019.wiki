@@ -17,3 +17,4 @@ Intro to Web Production2 Fall 2019 wiki!
 * Kira
 * Christian⚔️
 * Shellan 🌵 
+* Derek ⚡
