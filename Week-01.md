@@ -4,9 +4,9 @@
 * Discuss Ways of Seeing Responses
 * Intro to Unix + the Command Line
   * [Clean the Fridge Exercise](https://fm.hunter.cuny.edu/~leopoldr/Fall2019/week02/)
+* Web As Medium
 * Review: HTML
-* Authoring + Organizing HTML + CSS Documents
-* Demo WebDev Workflow: Text Editor, Running a Local Server + Live Editing in the Browser
+* Demo WebDev Workflow: Authoring HTML + CSS Files w/ Text Editor, Running a Local Server + Live Editing in the Browser
 * Running a Local HTTP Server w/ Python
 
 ***
