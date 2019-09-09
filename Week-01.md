@@ -18,11 +18,11 @@
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
   * [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf) - Tim Berners Lee, 2010 
 * Write a response to the readings. 1 - 3 paragraphs.
-* Using the command line create a directory that will become your class blog + begin creating sub directories with an html + css file - including last week's response + create a new HTML file for this week's.  
-* Copy your HTML document from last week's hw, create a new one + add in your response to the reading. This time, add at least **five ** HTML elements not represented by last week's sample HTML. Two must be HTML 5 elements. 
-* Add any CSS styling you already know. Make the page look yours with color, font, etc. Make it yours!
-* Using a local HTTP Server, get your code running in the browser at a TCP port.
-* Take a screenshot of your raw code and how it looks running in the browser. Post a link to your work [below](https://github.com/rebleo/webProduction2019/wiki/Week-01#student-work) before 6pm on Sunday September 15.
+* Using the command line create a directory that will become your class blog + begin creating sub directories to hold your web pages.
+* Copy your HTML document from last week's hw, create a new one + add in your response to the reading. Add at least **five ** HTML elements not represented by last week's sample html. Two must be HTML 5 elements. 
+* Add any CSS styling + positioning you already know.  Change the color, font, headers, positioning. Make it unique to your taste.
+* Using a local HTTP Server, get your code running in the browser.
+* Take a screenshot of your raw code and a second of how it looks running in the browser. Post a link to your work [below](https://github.com/rebleo/webProduction2019/wiki/Week-01#student-work) before 6pm on Sunday September 15.
 
 
 ###### Student Work:
