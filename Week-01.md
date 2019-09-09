@@ -4,6 +4,7 @@
 * Discuss Ways of Seeing Responses
 * Intro to Unix + the Command Line
   * [Clean the Fridge Exercise](https://fm.hunter.cuny.edu/~leopoldr/Fall2019/week02/)
+* Intro to Web Art
 * Review: HTML
 * Authoring + Organizing HTML + CSS Documents
 * Demo WebDev Workflow: Text Editor, Running a Local Server + Live Editing in the Browser
