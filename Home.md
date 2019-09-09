@@ -6,7 +6,7 @@ Intro to Web Production2 Fall 2019 wiki!
 * Nia 🤩💚
 * Esmeralda 💰
 * Camilla
-* Vivek
+* Vivek 😄 
 * Christopher🎮
 * Eduardo
 * Doris👌 😹 👌
