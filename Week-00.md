@@ -52,7 +52,7 @@
 * Marc
 * Marc P [My Reflection](https://drive.google.com/file/d/1KZmkpkrlD2aPyVHlI_T8jTcQ_C6cT7Mf/view)
 * Sarah [Reflection](https://drive.google.com/open?id=1Pm3UjxSQ2jmC4qcH8vUFoOuF1R4u-tSv) [What it looks like on Chrome](https://drive.google.com/open?id=1BV3oNJgfohBYHmy6J6R_onawOA1jua6s)
-* Haris
+* Haris [My Reflection](https://drive.google.com/file/d/1TXN-o9xy2zh6hAILRIhktaMuFe9v9PL5/view)[Web Preview](https://drive.google.com/file/d/15fU8zLn76OxSIokIotZNrpaRyrwA_3du/view)
 * Kira
 * Christian [Reflect](https://drive.google.com/file/d/1q65fCnC1KZxkhF9bSVKFuqleEQbro81L/view) [Chrome Preview](https://drive.google.com/open?id=1hey4hE9YNmRJwf-17vQ1n3Bpf3y9whJo)
 * Shellan 
