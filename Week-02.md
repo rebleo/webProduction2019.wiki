@@ -16,7 +16,7 @@
 
 
 ###### Assignment:
-* Using the web dev work flow, create a basic webpage that is an interactive self-portrait. Using media elements HTML + CSS. Try to create a work that does not include your photographic likeness. Host your self portrait on your class site + post a link to it below.
+* Using the web dev work flow, create a webpage that is an interactive self-portrait. Using media elements, HTML + CSS. Try to create a work that does not include your photographic likeness. Host your self portrait on your class site + post a link to it below.
 
 
 ###### Student Work:
