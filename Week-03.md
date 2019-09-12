@@ -1,7 +1,6 @@
 #### Week 4 - Monday September 23
 ###### In Class:
-* 
-
+* More CSS 
 ***
 
 ##### Resources:
