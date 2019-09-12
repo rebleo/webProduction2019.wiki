@@ -1,9 +1,11 @@
 #### Week 4 - Monday September 23
 ###### In Class:
-* More CSS 
+* Flex + Grid Display in CSS
 ***
 
-##### Resources:
+###### Resources:
+* CSS Flexbox - [Froggy Game](https://flexboxfroggy.com/)
+* CSS Grid - [Garden Game](https://cssgridgarden.com/)
 
 
 
@@ -13,7 +15,7 @@
 
 ###### Student Work:
 * [Rebecca]()
-* Anthony
+* Sanne
 * Cassandra
 * Andy
 * Nia
