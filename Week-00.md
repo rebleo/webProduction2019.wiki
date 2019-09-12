@@ -39,7 +39,7 @@
 
 ###### Student Work:
 * Rebecca - [My great project](https://twitter.com/rebeccaleopold/status/1169642845931745280)
-* Anthony
+* Sanne
 * Cassandra [Reflection](https://twitter.com/CassReadsComix/status/1170546946723012608)
 * Andy
 * Nia [Reflection](https://twitter.com/trinichick198/status/1170822995495063552/photo/1)
