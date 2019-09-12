@@ -1,4 +1,6 @@
 #### Week 5 - Monday October 7
+* No Class Nxt Week - October 14
+
 ###### In Class:
 * 
 
