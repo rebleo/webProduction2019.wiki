@@ -10,6 +10,7 @@
 ***
 
 ##### Resources:
+* [CSS Reference Links](https://github.com/rebleo/webProduction2019/blob/master/week02/week02.md)
 
 
 
