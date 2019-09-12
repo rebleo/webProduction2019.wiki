@@ -9,7 +9,9 @@
 * HTML
 
 ***
-##### [Week 2 Resources](https://github.com/rebleo/webProduction2019/blob/master/week01/week01.md)
+##### [Week 2 Resources]
+* [HTML Links](https://github.com/rebleo/webProduction2019/blob/master/week01/week01.md)
+* [Code + Lecture Notes](https://github.com/rebleo/webProduction2019/tree/master/week01)
 
 ***
 ###### Assignment:
