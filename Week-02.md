@@ -1,7 +1,7 @@
 #### Week 3 - Monday September 16
 ###### In Class:
-* Review: Demo WebDev Workflow: Text Editor, Running a Local Server + Live Editing in the Browser
-* Review: Running a Local HTTP Server w/ Python
+* Discuss HW
+* Review: Demo WebDev Workflow: Text Editor, Running a Local Server + Live Editing in the Browser + Running a Local HTTP Server w/ Python
 * HTML: Relative URLs + Media Elements
 * (re) Intro to CSS Styling
 * (re) Intro to Yr Film + Media Server
