@@ -45,5 +45,5 @@
 * Sarah
 * Haris
 * Kira
-* Christian
+* Christian [Code in Chrome Pt1](https://drive.google.com/open?id=1BKsWSmAgJYrpbStQTMqN5eGK0T_Gte3z)
 * Shellan
