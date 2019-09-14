@@ -32,7 +32,7 @@
 ###### Student Work:
 * [Rebecca]()
 * Sanne
-* Cassandra
+* Cassandra [Codes in Sublime](https://twitter.com/CassReadsComix/status/1172695345555496960) [Site in Broswer](https://twitter.com/CassReadsComix/status/1172695295521677312)
 * Andy
 * Nia
 * Esmeralda
