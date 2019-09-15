@@ -41,7 +41,7 @@
 * Rebecca - [My great project](https://twitter.com/rebeccaleopold/status/1169642845931745280)
 * Sanne
 * Cassandra [Reflection](https://twitter.com/CassReadsComix/status/1170546946723012608)
-* Andy
+* Andy [My Thoughtful Response] (https://drive.google.com/file/d/1WogjOeWyzRiUbjbRjh06mungJwZ-xWQd/view?usp=sharing)
 * Nia [Reflection](https://twitter.com/trinichick198/status/1170822995495063552/photo/1)
 * Esmeralda [My Reflection](https://drive.google.com/file/d/1swCnEI63YwOyYXL9m4x0kxL8XaezeAQm/view?usp=sharing)
 * Camilla
