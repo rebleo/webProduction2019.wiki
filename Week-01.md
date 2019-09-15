@@ -35,7 +35,7 @@
 * Cassandra [Codes in Sublime](https://twitter.com/CassReadsComix/status/1172695345555496960) [Site in Chrome](https://twitter.com/CassReadsComix/status/1172695295521677312)
 * Andy
 * Nia
-* Esmeralda [Raw Code Part 1](https://drive.google.com/open?id=15Le9QQOhp4ngE3qN2XoKYBrq9rXsUMuy)
+* Esmeralda [Raw Code Part 1](https://drive.google.com/open?id=15Le9QQOhp4ngE3qN2XoKYBrq9rXsUMuy) [Raw Code Part 2](https://drive.google.com/open?id=1J7xkuEQo5sPdv6NHQ-kGRD-9r5f2pC9j) [Raw Code Part 3](https://drive.google.com/open?id=1c8Yk3u-E3UUQu9RTpC8axyJchROIO7Gs) [Code in Chrome Part 1](https://drive.google.com/open?id=1yVWEqiCV2sOh4mzjwV50z0k6HgdhsWz0) [Code in Chrome Part 2](https://drive.google.com/open?id=1CXZcvo19cR-XMoXjozRb8tyZYzcgwlVx) [Code in Chrome Part 3](https://drive.google.com/open?id=1YnvZWajm-r2HlcI0zP_2SowNVh5xmrrJ) [Code in Chrome part 4](https://drive.google.com/open?id=1rPc0F8RbD9eQdsTg9m8gRjBkPUmXCV6M)
 * Camilla
 * Vivek
 * Christopher
