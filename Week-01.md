@@ -47,5 +47,5 @@
 * Kira
 * Christian [Code in Chrome Pt1](https://drive.google.com/open?id=1BKsWSmAgJYrpbStQTMqN5eGK0T_Gte3z),[Code in Chrome Pt2](https://drive.google.com/open?id=1qVWLJXvBvfm9MbqACkaGvDZWMzsgqFNL) [Raw Code Pt1](https://drive.google.com/open?id=12jDw-NS5QOLbDb2uflreqcA3VKvgVT9c),[Raw Code Pt2](https://drive.google.com/open?id=1m7Pu8Ah5_nUuPFy2G7ESBcu3A2XiURkS). [Local Server Site](http://localhost:912/reflections.html)
 * Shellan
-* Jessica [raw code](https://drive.google.com/file/d/1Vac5ueHsZfAmVrRweNE26wR2yc_wsBFA/view?usp=sharing),[raw code 2]
+* Jessica [raw code](https://drive.google.com/file/d/1Vac5ueHsZfAmVrRweNE26wR2yc_wsBFA/view?usp=sharing) [raw code 2]
 (https://drive.google.com/file/d/1YGWjz57QhIXy2OABvGQvlRZ60beoD059/view?usp=sharing)
