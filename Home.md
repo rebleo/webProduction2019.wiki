@@ -5,7 +5,6 @@ Intro to Web Production2 Fall 2019 wiki!
 * Andy (╯°□°）╯︵ 🙃
 * Nia 🤩💚
 * Esmeralda 💰
-* Camilla
 * Vivek 😄 
 * Christopher🎮
 * Eduardo🚫🧢
@@ -13,7 +12,6 @@ Intro to Web Production2 Fall 2019 wiki!
 * Marc 👍
 * Sarah 👾 
 * Haris 🦁
-* Kira
 * Christian⚔️
 * Shellan 🌵 
 * Derek ⚡
