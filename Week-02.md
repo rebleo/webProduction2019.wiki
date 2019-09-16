@@ -19,7 +19,7 @@
 1. Using writing/drawing utensils + paper - create a site map for yr class site		
 2. Using writing/drawing utensils + paper - Wireframe for yr self portrait
 3. Code yr portrait w/ HTML + CSS
-4. Code + publish yr site + post a link to the [home page here](https://github.com/rebleo/webProduction2019/wiki) + a link to yr self portrait below
+4. Code + publish yr site + post a link to the [home page here](https://github.com/rebleo/webProduction2019/wiki) + a link to yr self portrait [below](https://github.com/rebleo/webProduction2019/wiki/Week-02#student-work)
 
 * Using the web dev work flow, create a webpage that is an interactive self-portrait. Using media elements, HTML + CSS. Try to create a work that does not include your photographic likeness. Host your self portrait on your class site + post a link to it below.
 
@@ -38,6 +38,5 @@
 * Marc
 * Sarah
 * Haris
-* Kira
 * Christian
 * Shellan
