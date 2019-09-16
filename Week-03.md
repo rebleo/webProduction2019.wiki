@@ -19,13 +19,11 @@
 
 
 ###### Student Work:
-* [Rebecca]()
 * Sanne
 * Cassandra
 * Andy
 * Nia
 * Esmeralda
-* Camilla
 * Vivek
 * Christopher
 * Eduardo
@@ -33,6 +31,5 @@
 * Marc
 * Sarah
 * Haris
-* Kira
 * Christian
 * Shellan
