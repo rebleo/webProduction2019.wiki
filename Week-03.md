@@ -1,5 +1,6 @@
 #### Week 4 - Monday September 23
 * No Class Monday September 30
+* Review Classes + IDs
 
 ###### In Class:
 * Flex + Grid Display in CSS
