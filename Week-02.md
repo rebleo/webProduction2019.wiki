@@ -32,7 +32,6 @@
 * Andy
 * Nia
 * Esmeralda
-* Camilla
 * Vivek
 * Christopher
 * Eduardo
