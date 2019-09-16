@@ -5,6 +5,7 @@
 * Uploading Websites to Yr server via an SFTP client
 * HTML: Relative URLs + Media Elements
 * (re) Intro to CSS Styling, classes + ids
+* Web as Self Portrait
 
 
 ***
