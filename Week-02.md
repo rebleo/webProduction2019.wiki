@@ -16,6 +16,11 @@
 
 
 ###### Assignment:
+1. Using writing/drawing utensils + paper - create a site map for yr class site		
+2. Using writing/drawing utensils + paper - Wireframe for yr self portrait
+3. Code yr portrait w/ HTML + CSS
+4. Code + publish yr site
+
 * Using the web dev work flow, create a webpage that is an interactive self-portrait. Using media elements, HTML + CSS. Try to create a work that does not include your photographic likeness. Host your self portrait on your class site + post a link to it below.
 
 
