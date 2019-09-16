@@ -10,7 +10,8 @@
 ***
 
 ##### Resources:
-* [Web Dev Books Download Link](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
+* [Class Code](https://github.com/rebleo/webProduction2019/tree/master/week03/code)
+* [Class Notes](https://github.com/rebleo/webProduction2019/blob/master/week03/week03.pdf)
 * [CSS Reference Links](https://github.com/rebleo/webProduction2019/blob/master/week02/week02.md)
 * [Cyberduck](https://cyberduck.io/)
 
