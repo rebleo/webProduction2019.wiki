@@ -9,7 +9,7 @@ Intro to Web Production2 Fall 2019 wiki!
 * Christopher🎮
 * Eduardo🚫🧢
 * Doris👌 😹 👌
-* Marc 👍
+* [Marc](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/index.html)
 * [Sarah :space_invader: ](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/index.html)	
 * Haris 🦁
 * Christian⚔️
