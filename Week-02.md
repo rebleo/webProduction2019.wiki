@@ -41,6 +41,6 @@
 * Sarah [Home Page](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/index.html) * [Self Portrait](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/projects/selfportrait.html)
 * Haris | [Self-Portrait](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/selfportrait.html) | [Homepage](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/home.html) |
 * Christian
-* Shellan [Home Page](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/Index.html) [Self Portrait] (https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/selfportrait.html) |
+* Shellan [Home Page](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/Index.html) [Self Portrait](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/projects/selfportrait.html)
 * Jessica [homepage](https://fmundergrad.hunter.cuny.edu/~diaoj/medp150/html/285projects.html) 
 [portrait](https://fmundergrad.hunter.cuny.edu/~diaoj/medp150/html/week3.html)
