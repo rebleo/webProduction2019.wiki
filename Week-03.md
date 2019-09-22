@@ -2,6 +2,7 @@
 * No Class Monday September 30
 * Discuss + Critique HW
 * Review Classes + IDs
+* CSS Positioning
 
 ###### In Class:
 * Flex + Grid Display in CSS
