@@ -43,4 +43,4 @@
 * Christian
 * Shellan
 * Jessica [homepage](https://fmundergrad.hunter.cuny.edu/~diaoj/medp150/html/285projects.html) 
-[portrait] (https://fmundergrad.hunter.cuny.edu/~diaoj/medp150/html/week3.html)
+[portrait](https://fmundergrad.hunter.cuny.edu/~diaoj/medp150/html/week3.html)
