@@ -1,7 +1,8 @@
 #### Week 4 - Monday September 23
 * No Class Monday September 30
-* Discuss + Critique HW
+* Discuss HW
 * Review Classes + IDs
+* CSS Box Model
 * CSS Positioning
 * Flex + Grid Display in CSS
 ***
