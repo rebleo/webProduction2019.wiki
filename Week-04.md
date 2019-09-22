@@ -1,5 +1,5 @@
 #### Week 5 - Monday October 7
-* No Class Nxt Week - October 14
+* Class Nxt Week Meets on Wednesday the 16 
 * Flex + Grid Display
 
 ***
