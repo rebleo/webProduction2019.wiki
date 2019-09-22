@@ -25,7 +25,7 @@ This new website should include:
   * The use of at least one id
   * At least 2 instances of a class
   * Use your stylesheet to apply style to all 3 pages.
-5. Create a new web directory, a new RELATIVE link from the home page of yr class site + post a ABSOLUTE link to yr ImageNet response below.
+5. Create a new web directory, a new RELATIVE link from the home page of yr class site + post a ABSOLUTE link to yr ImageNet response below. Post your hw before 1pm on Sunday October 6th.
 
 
 ###### Student Work:
