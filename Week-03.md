@@ -24,7 +24,6 @@ This new website should include:
   * Three HTML files
   * Hyper links or a navigation bar that enables a viewer to navigate to all three pages. Think about your navigation on each page.
   * At least one image, video, audio and/or iframe tag
-  * Includes  
   * At least one logical semantic tag
   * The use of at least one id
   * At least 2 instances of a class
