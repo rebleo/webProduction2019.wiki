@@ -33,7 +33,7 @@
 * Andy
 * Nia
 * Esmeralda [Homepage](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/webpages/index.html) [Self Portrait](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/webpages/Week_3.html)
-* Vivek
+* Vivek [Homepage] (https://fmundergrad.hunter.cuny.edu/~kumarv/medwebpro/homewp1.html) [Self Portrait] (https://fmundergrad.hunter.cuny.edu/~kumarv/medwebpro/Week02.html)
 * Christopher
 * Eduardo
 * Doris
