@@ -4,7 +4,7 @@
 * Review Classes + IDs
 * CSS Box Model
 * CSS Positioning
-* Flex + Grid Display in CSS
+
 ***
 
 ###### Resources:
