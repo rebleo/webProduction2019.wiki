@@ -8,8 +8,6 @@
 ***
 
 ###### Resources:
-* CSS Flexbox - [Froggy Game](https://flexboxfroggy.com/)
-* CSS Grid - [Garden Game](https://cssgridgarden.com/)
 * [Web Dev Books Download Link](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
 
 ###### Assignment:
