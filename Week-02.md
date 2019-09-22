@@ -32,7 +32,7 @@
 * Cassandra [Link To my Homepage](https://fmundergrad.hunter.cuny.edu/~catapanoc/WebProduction/week01.html)
 * Andy
 * Nia
-* Esmeralda
+* Esmeralda [Homepage](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/webpages/index.html) [Self Portrait](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/webpages/Week_3.html)
 * Vivek
 * Christopher
 * Eduardo
