@@ -20,15 +20,15 @@
 4. Code an HTML page + include yr reading response + images from your time with the site. 
 Create a new web directory + link from your class site. 
 This new website should include:
-* An external CSS stylesheet that you authored in its entirety. 
-* Three HTML files
-* Hyper links or a navigation bar that enables a viewer to navigate to all three pages. Think about your navigation on each page.
-* At least one image, video, audio and/or iframe tag
-* Includes  
-* At least one logical semantic tag
-* The use of at least one id
-* At least 2 instances of a class
-* Use your stylesheet to apply style to all 3 pages.
+  * An external CSS stylesheet that you authored in its entirety. 
+  * Three HTML files
+  * Hyper links or a navigation bar that enables a viewer to navigate to all three pages. Think about your navigation on each page.
+  * At least one image, video, audio and/or iframe tag
+  * Includes  
+  * At least one logical semantic tag
+  * The use of at least one id
+  * At least 2 instances of a class
+  * Use your stylesheet to apply style to all 3 pages.
 
 
 
