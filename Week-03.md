@@ -8,6 +8,7 @@
 ***
 
 ###### Resources:
+* [CSS Positioning Links](https://github.com/rebleo/webProduction2019/blob/master/week02/week02.md#css-positioning)
 * [This week's helpful links](https://github.com/rebleo/webProduction2019/blob/master/week03/week03.md)
 * [Web Dev Books Download Link](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
 
