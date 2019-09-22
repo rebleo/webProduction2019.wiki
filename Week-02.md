@@ -38,7 +38,7 @@
 * Eduardo
 * Doris
 * Marc
-* Sarah [Home Page](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/index.html) 
+* Sarah [Home Page](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/index.html) * [Self Portrait](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/projects/selfportrait.html)
 * Haris | [Self-Portrait](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/selfportrait.html) | [Homepage](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/home.html) |
 * Christian
 * Shellan
