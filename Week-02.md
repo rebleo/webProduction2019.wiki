@@ -39,6 +39,6 @@
 * Doris
 * Marc
 * Sarah
-* Haris
+* Haris|[Self-Portrait](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/selfportrait.html)
 * Christian
 * Shellan
