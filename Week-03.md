@@ -3,7 +3,7 @@
 * Discuss HW
 * Review Classes + IDs
 * CSS Box Model
-* CSS Positioning
+* CSS Positioning - [here is code we will be looking at today](https://github.com/rebleo/webProduction2019/tree/master/week03)
 
 ***
 
