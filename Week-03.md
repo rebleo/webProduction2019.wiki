@@ -11,11 +11,11 @@
 * [Web Dev Books Download Link](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
 
 ###### Assignment:
-0. Do this MDN [positioning tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
-1. Read: [‘Nerd,’ ‘Nonsmoker,’ ‘Wrongdoer’: How Might A.I. Label You?](https://www.nytimes.com/2019/09/20/arts/design/imagenet-trevor-paglen-ai-facial-recognition.html) - Cade Metz, 9/20/2019
-2. Before Friday the 27th: Play around with the Image Net website - by Trevor Paglen + Kate Crawford. Be sure to right click on the resulting image, Open in a new tab + save to yr machine from there. 
-3. Write a response to the reading + yr experience with the Image Net website. 1 - 3 paragraphs.
-4. Using your "float" code from step 0 -  create a new web page + containing yr reading response + any images you wish to include from your time with the ImageNet site.  
+0. Read: [‘Nerd,’ ‘Nonsmoker,’ ‘Wrongdoer’: How Might A.I. Label You?](https://www.nytimes.com/2019/09/20/arts/design/imagenet-trevor-paglen-ai-facial-recognition.html) - Cade Metz, 9/20/2019
+1. Before Friday the 27th: Play around with the Image Net website - by Trevor Paglen + Kate Crawford. Be sure to right click on the resulting image, Open in a new tab + save to yr machine from there. 
+2. Write a response to the reading + yr experience with the Image Net website. 1 - 3 paragraphs.
+3. Do this MDN [positioning tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
+4. Using your "float" code from step 3 -  create a new web page + containing yr reading response + any images you wish to include from your time with the ImageNet site.  
 This new website should include:
   * An external CSS stylesheet that you author in its entirety. 
   * Three HTML files
