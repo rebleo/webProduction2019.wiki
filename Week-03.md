@@ -4,6 +4,7 @@
 * Semantic HTML + viewport tag
 * CSS Box Model
 * CSS Positioning - [here is code we will be looking at today](https://github.com/rebleo/webProduction2019/tree/master/week03)
+* Web Fonts + Google Font API
 * Look at ImageNet Roulette 
 * HW overview
 
@@ -32,7 +33,7 @@
 
 
 ###### Student Work:
-* Sanne
+
 * Cassandra
 * Andy
 * Nia
