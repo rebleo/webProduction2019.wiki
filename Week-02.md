@@ -28,7 +28,6 @@
 
 
 ###### Student Work:
-* Sanne
 * Cassandra [Link To my Homepage](https://fmundergrad.hunter.cuny.edu/~catapanoc/WebProduction/week01.html)
 * Andy
 * Nia
