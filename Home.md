@@ -10,7 +10,7 @@ Intro to Web Production2 Fall 2019 wiki!
 * Doris👌 😹 👌
 * [Marc](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/index.html)
 * [Sarah :space_invader: ](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/index.html)	
-* Haris 🦁
+* [Haris](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/home.html) 🦁
 * Christian⚔️
 * Shellan 🌵 
 * [Derek ⚡](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/index.html)
