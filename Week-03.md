@@ -11,9 +11,10 @@
 ***
 
 ###### Resources:
+* [Week 3 Class Notes, Code + links](https://github.com/rebleo/webProduction2019/tree/master/week03)
 * [CSS Positioning Links](https://github.com/rebleo/webProduction2019/blob/master/week02/week02.md#css-positioning)
 * [This week's helpful links](https://github.com/rebleo/webProduction2019/blob/master/week03/week03.md)
-* [Web Dev Books Download Link](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
+
 
 ###### Assignment:
 0. Read: [‘Nerd,’ ‘Nonsmoker,’ ‘Wrongdoer’: How Might A.I. Label You?](https://www.nytimes.com/2019/09/20/arts/design/imagenet-trevor-paglen-ai-facial-recognition.html) - Cade Metz, 9/20/2019
