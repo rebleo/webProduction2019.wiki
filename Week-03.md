@@ -1,7 +1,7 @@
 #### Week 4 - Monday September 23
 * No Class Monday September 30
 * Discuss HW
-* Review Classes + IDs
+* Semantic HTML + viewport tag
 * CSS Box Model
 * CSS Positioning - [here is code we will be looking at today](https://github.com/rebleo/webProduction2019/tree/master/week03)
 
