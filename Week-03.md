@@ -4,7 +4,9 @@
 * Semantic HTML + viewport tag
 * CSS Box Model
 * CSS Positioning - [here is code we will be looking at today](https://github.com/rebleo/webProduction2019/tree/master/week03)
-* 
+* Look at ImageNet Roulette 
+* HW overview
+
 ***
 
 ###### Resources:
