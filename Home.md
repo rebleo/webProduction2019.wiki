@@ -13,4 +13,4 @@ Intro to Web Production2 Fall 2019 wiki!
 * Haris 🦁
 * Christian⚔️
 * Shellan 🌵 
-* Derek ⚡
+* [Derek ⚡](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/index.html)
