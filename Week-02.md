@@ -44,4 +44,4 @@
 * Shellan [Home Page](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/Index.html) [Self Portrait](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/selfportrait.html)
 * Jessica [homepage](https://fmundergrad.hunter.cuny.edu/~diaoj/medp150/html/285projects.html) 
 [portrait](https://fmundergrad.hunter.cuny.edu/~diaoj/medp150/html/week3.html)
-* Derek [Homepage](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/index.html) [Self Portrait](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/hw03/hw3.html)
+* Derek [Homepage](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/index.html) - [Self Portrait](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/hw03/hw3.html)
