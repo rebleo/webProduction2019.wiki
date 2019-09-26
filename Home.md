@@ -1,4 +1,4 @@
-Intro to Web Production2 Fall 2019 wiki!
+Intro to Web Production Fall 2019 wiki!
 
 * Cassandra :smile: 
 * [Andy](https://fmundergrad.hunter.cuny.edu/~chena/MEDP285/) (╯°□°）╯︵ 🙃
