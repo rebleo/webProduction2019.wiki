@@ -12,5 +12,5 @@ Intro to Web Production2 Fall 2019 wiki!
 * [Sarah :space_invader: ](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/index.html)	
 * [Haris](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/home.html) 🦁
 * Christian⚔️
-* Shellan 🌵 
+* [Shellan 🌵](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/Index.html)
 * [Derek ⚡](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/index.html)
