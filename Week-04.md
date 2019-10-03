@@ -11,6 +11,10 @@
 * [Web Dev Books Download Link](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
 
 ###### Assignment:
+0. Read - [Web Work - A History of Net Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2001
+1. more tbd
+
+###### Student Work:
 * Sanne
 * Cassandra
 * Andy
