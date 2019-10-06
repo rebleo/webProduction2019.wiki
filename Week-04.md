@@ -1,7 +1,9 @@
 #### Week 5 - Monday October 7
 * No Class Monday September 30
 * Class Nxt Week Meets on Wednesday the 16 
+* Net Art
 * Flex + Grid Display
+* Code Studio
 
 ***
 
@@ -12,10 +14,9 @@
 
 ###### Assignment:
 0. Read - [Web Work - A History of Net Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2001
-1. more tbd
+1. TBD 
 
 ###### Student Work:
-* Sanne
 * Cassandra
 * Andy
 * Nia
