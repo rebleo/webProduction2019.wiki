@@ -30,7 +30,7 @@
 ###### Student Work:
 * Cassandra [Link To my Homepage](https://fmundergrad.hunter.cuny.edu/~catapanoc/WebProduction/week01.html)
 * Andy
-* Nia (https://fmundergrad.hunter.cuny.edu/~feldern/webpages/week03.html)
+* Nia[Self Portrait](https://fmundergrad.hunter.cuny.edu/~feldern/webpages/week03.html)
 * Esmeralda [Homepage](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/webpages/index.html) [Self Portrait](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/webpages/Week_3.html)
 * Vivek [Homepage](https://fmundergrad.hunter.cuny.edu/~kumarv/medwebpro/homewp1.html) [Self Portrait](https://fmundergrad.hunter.cuny.edu/~kumarv/medwebpro/Week02.html)
 * Christopher [Homepage](https://fmundergrad.hunter.cuny.edu/~mendezc/medp285_site/index.html) | [Self Portrait](https://fmundergrad.hunter.cuny.edu/~mendezc/medp285_site/Week02/week02.html)
