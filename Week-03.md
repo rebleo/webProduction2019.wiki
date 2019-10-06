@@ -38,7 +38,7 @@
 * Cassandra
 * Andy
 * Nia
-* Esmeralda
+* Esmeralda [Response](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/webpages/Week_4.html)
 * Vivek
 * Christopher
 * Eduardo
