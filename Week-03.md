@@ -44,7 +44,7 @@
 * Eduardo
 * Doris
 * Marc [Response](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/week03/hwpage1/hwpage1.html)
-* Sarah
+* Sarah [Response - Float Code](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/responses/float.html)
 * Haris | [Response](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/week03response.html)
 * Christian
 * Shellan
