@@ -43,7 +43,7 @@
 * Christopher
 * Eduardo
 * Doris
-* Marc
+* Marc [Response](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/week03/hwpage1/hwpage1.html)
 * Sarah
 * Haris
 * Christian
