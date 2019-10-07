@@ -2,8 +2,9 @@
 * No Class Monday September 30
 * Class Nxt Week Meets on Wednesday the 16 
 * Net Art
+* Image files for the web
 * Flex + Grid Display
-* Code Studio
+* Code Studio: Flexbox Hackathon
 
 ***
 
