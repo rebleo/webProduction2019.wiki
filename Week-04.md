@@ -20,14 +20,14 @@
 2. Write a response to the reading and the artwork you chose. Using at least one image from the artwork. Create a webpage to host it + post a link to it below - before 5pm Tuesday October 15th.
 3. Create a net art piece for next class. Host it on your server + post a link to it in advance of next week's class below.
 It should contain:
-* Responsive Web Design
-* Flex Display
-* An external CSS stylesheet that you author in its entirety. 
-* UX elements with feed back for the user
-* Media elements images, video, audio and/or iframe tag
-* At three logical semantic HTML tags
-* The use of at least one id
-* At least 2 instances of a class
+  * Responsive Web Design
+  * Flex Display
+  * An external CSS stylesheet that you author in its entirety. 
+  * UX elements with feed back for the user
+  * Media elements images, video, audio and/or iframe tag
+  * At three logical semantic HTML tags
+  * The use of at least one id
+  * At least 2 instances of a class
 
 ###### Student Work:
 * Rebecca - [My NETArt Response]() + [MY NETArt Work]()
