@@ -1,5 +1,7 @@
-#### Week 6 - Monday October 7
-###### In Class:
+#### Week 6 - Wednesday October 16
+* Flex Shrink + Flex Grow
+* Grid Display 
+*
 * 
 
 ***
@@ -9,11 +11,10 @@
 
 
 ###### Assignment:
-
+1. 
 
 
 ###### Student Work:
-* Sanne
 * Cassandra
 * Andy
 * Nia
