@@ -39,7 +39,7 @@
 * Marc [Self-Portrait](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/week02/week02.html)
 * Sarah [Home Page](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/index.html) * [Self Portrait](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/projects/selfportrait.html)
 * Haris | [Self-Portrait](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/selfportrait.html) |
-* Christian
+* Christian [Self-Portrait](https://fmundergrad.hunter.cuny.edu/~trivinoc/project/Homework.htmlhttps://fmundergrad.hunter.cuny.edu/~trivinoc/project/Homework.html)
 * Shellan [Home Page](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/Index.html) [Self Portrait](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/selfportrait.html)
 * Jessica [homepage](https://fmundergrad.hunter.cuny.edu/~diaoj/medp150/html/285projects.html) 
 [portrait](https://fmundergrad.hunter.cuny.edu/~diaoj/medp150/html/week3.html)
