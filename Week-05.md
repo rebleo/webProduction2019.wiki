@@ -7,6 +7,7 @@
 ***
 
 ##### Resources:
+* [Flex + Grid Links](https://github.com/rebleo/webProduction2019/blob/master/week05/week05.md)
 * CSS Flexbox - [Froggy Game](https://flexboxfroggy.com/)
 * CSS Grid - [Garden Game](https://cssgridgarden.com/)
 
