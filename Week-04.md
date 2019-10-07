@@ -9,6 +9,7 @@
 ***
 
 ##### Resources:
+* [Week 5 Links](https://github.com/rebleo/webProduction2019/blob/master/week04/week04.md)
 * CSS Flexbox - [Froggy Game](https://flexboxfroggy.com/)
 * CSS Grid - [Garden Game](https://cssgridgarden.com/)
 * [Web Dev Books Download Link](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
