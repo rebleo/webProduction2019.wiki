@@ -3,7 +3,7 @@
 * Class Nxt Week Meets on Wednesday the 16 
 * Net Art
 * Image files for the web
-* Flex + Grid Display
+* Intro Flex Display
 * Code Studio: Flexbox Hackathon
 
 ***
