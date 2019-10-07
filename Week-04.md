@@ -10,6 +10,7 @@
 
 ##### Resources:
 * [Week 5 Links](https://github.com/rebleo/webProduction2019/blob/master/week04/week04.md)
+* [Flex + Grid Links](https://github.com/rebleo/webProduction2019/blob/master/week05/week05.md)
 * [Web Dev Books Download Link](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
 
 ###### Assignment:
