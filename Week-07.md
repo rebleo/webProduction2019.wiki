@@ -1,4 +1,4 @@
-#### Week 8 - Monday October 28
+#### Week 8 - Monday October 21
 ###### In Class:
 * 
 
