@@ -39,7 +39,7 @@ It should contain:
 * Eduardo
 * Doris
 * Marc
-* Sarah
+* Sarah - [NetArt response](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/responses/net-art-response.html)
 * Haris
 * Christian
 * Shellan
