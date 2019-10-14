@@ -41,5 +41,5 @@ It should contain:
 * Marc
 * Sarah - [NetArt response](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/responses/net-art-response.html)
 * Haris
-* Christian
+* Christian - [Net.Art response](https://fmundergrad.hunter.cuny.edu/~trivinoc/project/ArtNet.html)
 * Shellan
