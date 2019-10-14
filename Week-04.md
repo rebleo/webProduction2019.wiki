@@ -33,7 +33,7 @@ It should contain:
 * Cassandra
 * Andy
 * Nia
-* Esmeralda
+* Esmeralda - [My NETArt Response](
 * Vivek
 * Christopher
 * Eduardo
