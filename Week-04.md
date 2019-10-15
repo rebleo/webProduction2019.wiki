@@ -33,7 +33,7 @@ It should contain:
 * Cassandra
 * Andy
 * Nia
-* Esmeralda - [My NETArt Response](
+* Esmeralda - [My NETArt Response](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/Week_5.html)
 * Vivek
 * Christopher
 * Eduardo [Net.Art Response](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week4response.html) [Net.Art](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week4netart.html)
