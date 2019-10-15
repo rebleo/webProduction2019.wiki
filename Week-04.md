@@ -42,4 +42,4 @@ It should contain:
 * Sarah - [NetArt response](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/responses/net-art-response.html)
 * Haris
 * Christian - [Net.Art response](https://fmundergrad.hunter.cuny.edu/~trivinoc/project/ArtNet.html)
-* Shellan
+* Shellan - [Net.Art response](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/netArt.html)
