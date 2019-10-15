@@ -6,7 +6,7 @@ Intro to Web Production Fall 2019 wiki!
 * [Esmeralda 💰](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/webpages/index.html)
 * Vivek 😄 
 * [Christopher](https://fmundergrad.hunter.cuny.edu/~mendezc/medp285_site/index.html)🛹
-* [Eduardo](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/Eddies285Blog.html)🚫🧢
+* [Eduardo](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/medp285homepage.html)🚫🧢
 * Doris👌 😹 👌
 * [Marc](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/index.html)
 * [Sarah :space_invader: ](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/index.html)	
