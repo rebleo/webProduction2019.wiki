@@ -36,7 +36,7 @@ It should contain:
 * Esmeralda - [My NETArt Response](
 * Vivek
 * Christopher
-* Eduardo [Net.Art Response] (https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week4response.html) [Net.Art] (https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week4netart.html)
+* Eduardo [Net.Art Response](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week4response.html) [Net.Art](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week4netart.html)
 * Doris
 * Marc
 * Sarah - [NetArt response](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/responses/net-art-response.html)
