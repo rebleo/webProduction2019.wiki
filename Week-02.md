@@ -34,7 +34,7 @@
 * Esmeralda [Homepage](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/webpages/index.html) [Self Portrait](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/webpages/Week_3.html)
 * Vivek [Homepage](https://fmundergrad.hunter.cuny.edu/~kumarv/medwebpro/homewp1.html) [Self Portrait](https://fmundergrad.hunter.cuny.edu/~kumarv/medwebpro/Week02.html)
 * Christopher [Homepage](https://fmundergrad.hunter.cuny.edu/~mendezc/medp285_site/index.html) | [Self Portrait](https://fmundergrad.hunter.cuny.edu/~mendezc/medp285_site/Week02/week02.html)
-* Eduardo[Self-Portrait](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week02.html)[Homepage](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/Eddies285Blog.html)
+* Eduardo[Self-Portrait](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week02.html)[Homepage](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/medp285homepage.html)
 * Doris
 * Marc [Self-Portrait](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/week02/week02.html)
 * Sarah [Home Page](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/index.html) * [Self Portrait](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/projects/selfportrait.html)
