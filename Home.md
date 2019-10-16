@@ -2,6 +2,7 @@ Intro to Web Production Fall 2019 wiki!
 
 * Cassandra :smile: 
 * [Andy](https://fmundergrad.hunter.cuny.edu/~chena/MEDP285/) (╯°□°）╯︵ 🙃
+* Jessica
 * [Nia👽](https://fmundergrad.hunter.cuny.edu/~feldern/webpages/index.html)
 * [Esmeralda 💰](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/index.html)
 * Vivek 😄 
