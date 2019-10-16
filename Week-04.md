@@ -40,6 +40,6 @@ It should contain:
 * Doris
 * Marc
 * Sarah - [NetArt response](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/responses/net-art-response.html)
-* Haris
+* Haris | [NetArt Response](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/week04response.html) | [My Net Art](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/netart.html)
 * Christian - [Net.Art response](https://fmundergrad.hunter.cuny.edu/~trivinoc/project/ArtNet.html) [Net.Art](https://fmundergrad.hunter.cuny.edu/~trivinoc/project/Mazex.html)
 * Shellan - [Net.Art response](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/netArt.html)
