@@ -12,22 +12,9 @@
 * CSS Grid - [Garden Game](https://cssgridgarden.com/)
 
 
-
 ###### Assignment:
 1. Read: [CSS Grid](https://medium.com/deemaze-software/css-grid-responsive-layouts-and-components-eee1badd5a2f) - Rafaela Ferro 2018
-2. Begin work on CSS grid project. Be prepared to work in class on Monday.
+2. Begin work on CSS grid project. 
+3. Create a 3 slide slide deck presenting your project idea to the class. It should include wireframes of yr design idea.
+4. Be prepared to work in class on Monday.
 
-###### Student Work:
-* Cassandra
-* Andy
-* Nia
-* Esmeralda
-* Vivek
-* Christopher
-* Eduardo
-* Doris
-* Marc
-* Sarah
-* Haris
-* Christian
-* Shellan
