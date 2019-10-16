@@ -39,7 +39,7 @@ It should contain:
 * Eduardo [Net.Art Response](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week4response.html) [Net.Art](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week4netart.html)
 * Doris
 * Marc
-* Sarah - [NetArt response](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/responses/net-art-response.html)
+* Sarah - [NetArt response](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/responses/net-art-response.html) * [My NetArt](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/projects/net-art.html)
 * Haris | [NetArt Response](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/week04response.html) | [My Net Art](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/netart.html)
 * Christian - [Net.Art response](https://fmundergrad.hunter.cuny.edu/~trivinoc/project/ArtNet.html) [Net.Art](https://fmundergrad.hunter.cuny.edu/~trivinoc/project/Mazex.html)
 * Shellan - [Net.Art response](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/netArt.html)
