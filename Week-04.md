@@ -33,7 +33,8 @@ It should contain:
 * Andy [Web Work Response & Net Art](https://fmundergrad.hunter.cuny.edu/~chena/medp285/week4.html)
 * Nia
 * Esmeralda - [My NETArt Response](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/Week_5.html)
-* Vivek - (https://fmundergrad.hunter.cuny.edu/~kumarv/medwebpro/week04.html)[Net.Art response]
+* Christopher
+* Vivek - [Net.Art Response](https://fmundergrad.hunter.cuny.edu/~kumarv/medwebpro/week04.html)
 * Eduardo [Net.Art Response](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week4response.html) [Net.Art](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week4netart.html)
 * Doris
 * Marc
