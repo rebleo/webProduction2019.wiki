@@ -29,7 +29,6 @@ It should contain:
   * At least 2 instances of a class
 
 ###### Student Work:
-* Rebecca - [My NETArt Response]() + [MY NETArt Work]()
 * Cassandra
 * Andy
 * Nia
