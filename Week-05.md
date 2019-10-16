@@ -1,7 +1,7 @@
 #### Week 6 - Wednesday October 16
 * Flex Shrink + Flex Grow
 * Grid Display 
-* Intro 2 CSS Animations
+* CSS Grid Layout Pair Programming.
 
 ***
 
@@ -16,7 +16,6 @@
 
 ###### Assignment:
 1. Read: [CSS Grid](https://medium.com/deemaze-software/css-grid-responsive-layouts-and-components-eee1badd5a2f) - Rafaela Ferro 2018
-2. Begin work on CSS grid project. 
-3. Create a 3 slide slide deck presenting your project idea to the class. It should include wireframes of yr design idea.
-4. Be prepared to work in class on Monday.
+2. With your partner (either in person or remotely) - finish your Grid layout website. 
+3. Be prepared to present your web site to the class on Monday. Each partner should be able to describe the design plan + technical execution. 
 
