@@ -36,7 +36,7 @@
 ###### Student Work:
 
 * Cassandra
-* Andy
+* Andy [Week 3](https://fmundergrad.hunter.cuny.edu/~chena/medp285/week3.html)
 * Nia [Response](https://fmundergrad.hunter.cuny.edu/~feldern/webpages/week03.html)
 * Esmeralda [Response](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/webpages/Week_4.html)
 * Vivek
