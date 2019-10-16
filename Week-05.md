@@ -14,7 +14,7 @@
 
 
 ###### Assignment:
-1. read: [CSS Grid](https://medium.com/deemaze-software/css-grid-responsive-layouts-and-components-eee1badd5a2f) - Rafaela Ferro 2018
+1. Read: [CSS Grid](https://medium.com/deemaze-software/css-grid-responsive-layouts-and-components-eee1badd5a2f) - Rafaela Ferro 2018
 
 
 ###### Student Work:
