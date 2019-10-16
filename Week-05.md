@@ -4,6 +4,8 @@
 * CSS Grid Layout Pair Programming.
 
 ***
+##### Assignment:
+[Pair Programming Project](https://github.com/rebleo/webProduction2019/blob/master/week06/week06.md)
 
 ##### Resources:
 * [Flex + Grid Links](https://github.com/rebleo/webProduction2019/blob/master/week05/week05.md)
