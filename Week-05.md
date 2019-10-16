@@ -1,8 +1,7 @@
 #### Week 6 - Wednesday October 16
 * Flex Shrink + Flex Grow
 * Grid Display 
-* CSS Animations
-
+* Intro 2 CSS Animations
 
 ***
 
