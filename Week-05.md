@@ -7,7 +7,7 @@
 * [Flex + Grid Links](https://github.com/rebleo/webProduction2019/blob/master/week05/week05.md)
 * [MDN Grids](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout)
 * [CSS Tricks - Getting Started w/ Grids](https://css-tricks.com/getting-started-css-grid/)
-* [CSS Tricks - A Complete Guide to Grids](https://css-tricks.com/snippets/css/complete-guide-grid/
+* [CSS Tricks - A Complete Guide to Grids](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * CSS Flexbox - [Froggy Game](https://flexboxfroggy.com/)
 * CSS Grid - [Garden Game](https://cssgridgarden.com/)
 
