@@ -1,11 +1,7 @@
 #### Week 6 - Wednesday October 16
 * Flex Shrink + Flex Grow
 * Grid Display 
-* CSS Grid Layout Pair Programming.
-
-***
-##### Assignment:
-[Pair Programming Project](https://github.com/rebleo/webProduction2019/blob/master/week06/week06.md)
+* CSS Grid Layout Pair Programming
 
 ##### Resources:
 * [Flex + Grid Links](https://github.com/rebleo/webProduction2019/blob/master/week05/week05.md)
@@ -16,7 +12,7 @@
 * CSS Grid - [Garden Game](https://cssgridgarden.com/)
 
 
-###### Assignment:
+###### Assignment: [Pair Programming Project](https://github.com/rebleo/webProduction2019/blob/master/week06/week06.md)
 1. Read: [CSS Grid](https://medium.com/deemaze-software/css-grid-responsive-layouts-and-components-eee1badd5a2f) - Rafaela Ferro 2018
 2. With your partner (either in person or remotely) - finish your Grid layout website. 
 3. Be prepared to present your web site to the class on Monday. Each partner should be able to describe the design plan + technical execution. 
