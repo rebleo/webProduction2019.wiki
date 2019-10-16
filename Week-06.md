@@ -1,6 +1,5 @@
 #### Week 7 - Monday October 21
-###### In Class:
-* 
+* Work on grid exercise
 
 ***
 
@@ -13,7 +12,6 @@
 
 
 ###### Student Work:
-* Sanne
 * Cassandra
 * Andy
 * Nia
