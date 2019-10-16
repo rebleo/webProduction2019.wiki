@@ -14,7 +14,7 @@
 
 
 ###### Assignment:
-1. 
+1. read: https://medium.com/deemaze-software/css-grid-responsive-layouts-and-components-eee1badd5a2f
 
 
 ###### Student Work:
