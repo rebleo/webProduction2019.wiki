@@ -7,21 +7,5 @@
 
 
 
-###### Assignment:
 
 
-
-###### Student Work:
-* Cassandra
-* Andy
-* Nia
-* Esmeralda
-* Vivek
-* Christopher
-* Eduardo
-* Doris
-* Marc
-* Sarah
-* Haris
-* Christian
-* Shellan
