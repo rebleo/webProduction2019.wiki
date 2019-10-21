@@ -16,6 +16,7 @@
 * Rebecca - [skew()](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/skew)
 * Christian - [animation-direction()](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
 * Esmeralda - [animation-timing-function](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function) 
+* Shellan - [animation-play-state](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-play-state)
 
 ***
 ##### CSS Animations:
