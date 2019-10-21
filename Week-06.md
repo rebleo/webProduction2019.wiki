@@ -13,7 +13,7 @@
 5. Create a new web work using CSS Transitions / Animations. [Post here]()
 
 ##### CSS Properties Research:
-* [Rebecca](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/skew)
+* Rebecca - [skew()](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/skew)
 * [Christian](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
 *
 
