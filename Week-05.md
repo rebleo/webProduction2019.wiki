@@ -20,7 +20,6 @@
 4. (Updated Monday @ beginning of class) Post a link to yr pair project below.
 
 ##### Pair Programming Projects:
-* [My name + my partner's name]()
 * [Sarah + Jessica](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/projects/food.html)
 * [Nia + Andy](https://fmundergrad.hunter.cuny.edu/~chena/medp285/project/level1.html)
 * [Haris + Chris](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/gridpage.html)
