@@ -1,6 +1,7 @@
 Intro to Web Production Fall 2019 wiki!
 
 * [Andy](https://fmundergrad.hunter.cuny.edu/~chena/MEDP285/) (╯°□°）╯︵ 🙃
+* [Derek ⚡](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/index.html)
 * Jessica
 * [Nia👽](https://fmundergrad.hunter.cuny.edu/~feldern/webpages/index.html)
 * [Esmeralda 💰](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/index.html)
@@ -12,4 +13,4 @@ Intro to Web Production Fall 2019 wiki!
 * [Haris](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/home.html) 🦁
 * [Christian⚔️](https://fmundergrad.hunter.cuny.edu/~trivinoc/project/index.html)
 * [Shellan 🌵](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/Index.html)
-* [Derek ⚡](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/index.html)
+
