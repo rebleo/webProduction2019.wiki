@@ -25,6 +25,6 @@
 * [Nia + Andy](https://fmundergrad.hunter.cuny.edu/~chena/medp285/project/level1.html)
 * [Haris + Chris](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/gridpage.html)
 * [Christian + Esmeralda](https://fmundergrad.hunter.cuny.edu/~trivinoc/project/florida/home.html)
-* [Derek + ](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/hw06/index.html)
+* [Derek + Doris](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/hw06/index.html)
 * [Eddie](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/flexandgridweek6.html) + [Vivek](https://fmundergrad.hunter.cuny.edu/~kumarv/medwebpro/week05.html)
 
