@@ -6,10 +6,9 @@
 
 ##### CSS Properties Research:
 * [Rebecca](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/skew)
-*
+* [Christian](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
 *
 
 ***
 ##### CSS Animations:
 * [Rebecca]()
-
