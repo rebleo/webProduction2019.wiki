@@ -15,7 +15,7 @@
 ##### CSS Properties Research:
 * Rebecca - [skew()](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/skew)
 * Christian - [animation-direction()](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
-*
+* Esmeralda - [animation-timing-function](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function) 
 
 ***
 ##### CSS Animations:
