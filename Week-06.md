@@ -14,7 +14,7 @@
 
 ##### CSS Properties Research:
 * Rebecca - [skew()](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/skew)
-* [Christian](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
+* Christian - [animation-direction()](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
 *
 
 ***
