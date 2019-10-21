@@ -17,4 +17,9 @@
 1. Read: [CSS Grid](https://medium.com/deemaze-software/css-grid-responsive-layouts-and-components-eee1badd5a2f) - Rafaela Ferro 2018
 2. With your partner (either in person or remotely) - finish your Grid layout website. 
 3. Be prepared to present your web site to the class on Monday. Each partner should be able to describe the design plan + technical execution. 
+4. (Updated Monday @ beginning of class) Post a link to yr pair project below.
+
+##### Pair Programming Projects:
+* [My name + my partner's name]()
+
 
