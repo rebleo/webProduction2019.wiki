@@ -2,6 +2,7 @@
 * Look at + Critique Pair Programming Projects
 * CSS Animations
 * CSS Studio
+* [Week 06 - Code, class notes, etc](https://github.com/rebleo/webProduction2019/tree/master/week06)
 
 #### [HW due by 8pm October 27](https://github.com/rebleo/webProduction2019/blob/master/week06/week06HW.md)
 
