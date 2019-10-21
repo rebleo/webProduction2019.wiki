@@ -4,13 +4,12 @@
 * CSS Studio
 
 
-***
-
-##### CSS Property Research:
+##### CSS Properties Research:
 * [Rebecca](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/skew)
 *
 *
 
+***
 ##### CSS Animations:
 * [Rebecca]()
 
