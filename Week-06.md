@@ -3,7 +3,7 @@
 * CSS Animations
 * CSS Studio
 
-#### [HW due by 8pm October 27](https://github.com/rebleo/webProduction2019/blob/master/week07/week07HW.md)
+#### [HW due by 8pm October 27](https://github.com/rebleo/webProduction2019/blob/master/week06/week06HW.md)
 
 ##### CSS Properties Research:
 * Rebecca - [skew()](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/skew)
