@@ -22,7 +22,7 @@
 ##### Pair Programming Projects:
 * [My name + my partner's name]()
 * [Sarah + Jessica](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/projects/food.html)
-* [Nia and Andy](https://fmundergrad.hunter.cuny.edu/~chena/medp285/project/level1.html)
+* [Nia + Andy](https://fmundergrad.hunter.cuny.edu/~chena/medp285/project/level1.html)
 * [Haris + Chris](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/gridpage.html)
 * [Christian + Esmeralda](https://fmundergrad.hunter.cuny.edu/~trivinoc/project/florida/home.html)
 
