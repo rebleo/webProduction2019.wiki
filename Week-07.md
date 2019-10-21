@@ -1,11 +1,7 @@
 #### Week 8 - Monday October 28
-###### In Class:
-* 
+* Intro to JavaScript
 
 ***
-
-##### Resources:
-
 
 
 ###### Assignment:
