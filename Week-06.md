@@ -11,6 +11,7 @@
 * Christian - [animation-direction()](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
 * Esmeralda - [animation-timing-function](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function) 
 * Haris - [animation-play-state](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-play-state)
+* Sarah - [blur()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/blur)
 
 ***
 ##### CSS Animations:
