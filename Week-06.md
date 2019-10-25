@@ -12,6 +12,7 @@
 * Esmeralda - [animation-timing-function](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function) 
 * Haris - [animation-play-state](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-play-state)
 * Sarah - [blur()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/blur)
+* Jessica-[animation-name](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
 
 ***
 ##### CSS Animations:
