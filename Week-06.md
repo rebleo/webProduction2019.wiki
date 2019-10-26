@@ -14,6 +14,7 @@
 * Sarah - [blur()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/blur)
 * Jessica-[animation-name](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
 * Nia - [animation-duration](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration)
+* Marc - [drop-shadow()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/drop-shadow)
 
 ***
 ##### CSS Animations:
