@@ -18,7 +18,11 @@
 * Derek - [brightness()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/brightness)
 * Chris - [contrast()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/contrast)
 
-***
+*Eddie- [<angle>()] 
+(
+***https://developer.mozilla.org/en-US/docs/Web/CSS/angle#grad)
+
+
 ##### CSS Animations:
 * [Rebecca]()
 * Haris - [Springy Animation](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/animationexampleplaypause.html)
