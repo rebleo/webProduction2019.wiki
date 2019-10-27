@@ -15,6 +15,7 @@
 * Jessica-[animation-name](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
 * Nia - [animation-duration](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration)
 * Marc - [drop-shadow()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/drop-shadow)
+* Derek - [brightness()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/brightness)
 
 ***
 ##### CSS Animations:
