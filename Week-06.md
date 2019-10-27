@@ -17,7 +17,7 @@
 * Marc - [drop-shadow()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/drop-shadow)
 * Derek - [brightness()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/brightness)
 * Chris - [contrast()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/contrast)
-
+* Shellan - [saturate()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/saturate)
 * Eddie - [angle()](https://developer.mozilla.org/en-US/docs/Web/CSS/angle#grad)
 
 
