@@ -18,9 +18,8 @@
 * Derek - [brightness()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/brightness)
 * Chris - [contrast()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/contrast)
 
-*Eddie- [<angle>()] 
-(
-***https://developer.mozilla.org/en-US/docs/Web/CSS/angle#grad)
+*Eddiev- [angle()] 
+(https://developer.mozilla.org/en-US/docs/Web/CSS/angle#grad)
 
 
 ##### CSS Animations:
