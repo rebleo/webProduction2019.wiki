@@ -21,4 +21,4 @@
 ***
 ##### CSS Animations:
 * [Rebecca]()
-* Haris - [Spring Animation](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/animationexampleplaypause.html)
+* Haris - [Springy Animation](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/animationexampleplaypause.html)
