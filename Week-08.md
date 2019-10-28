@@ -1,5 +1,6 @@
 #### Week 9 - Monday November 4
-* HTML, CSS + Intro to JS Test
+* HTML, CSS + Intro to JS Written Quiz
+* More JavaScript
 
 ***
 
