@@ -20,7 +20,7 @@
 * Shellan - [saturate()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/saturate)
 * Eddie - [animation delay()](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay)
 * Vivek- [text-shadow](https://developer.mozilla.org/en-US/docs/Web/CSS/text-shadow)
-* Andy
+* Andy - [invert()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/invert)
 
 ##### CSS Animations:
 * [Rebecca]()
