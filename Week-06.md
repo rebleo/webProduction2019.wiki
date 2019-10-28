@@ -31,3 +31,4 @@
 * Vivek- [Animation](https://fmundergrad.hunter.cuny.edu/~kumarv/medwebpro/week06.html)
 * Eddie- [Animation](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week6_animationdelay.html)
 * Sarah - [Blur Animation](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/projects/animation.html)
+* Nia - [Animation](https://fmundergrad.hunter.cuny.edu/~feldern/webpages/week06.html)
