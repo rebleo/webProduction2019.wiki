@@ -19,6 +19,7 @@
 * Chris - [contrast()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/contrast)
 * Shellan - [saturate()](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/saturate)
 * Eddie - [animation delay()](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay)
+* Vivek- [text-shadow](https://www.w3schools.com/cssref/css3_pr_text-shadow.asp)
 
 
 ##### CSS Animations:
