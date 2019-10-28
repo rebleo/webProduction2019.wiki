@@ -9,7 +9,7 @@
 * Read:
   * [What is Web 2.0](http://oldobjectsnewideas.com/_reading/theSocialMediaReader.pdf) - Tim O'Reilly (ch 4 page 32 in the Social Media Reader), 2005
   * [Web Squared](http://oldobjectsnewideas.com/_reading/webSquared_2009.pdf) - Tim O’Reilly and John Battelle, 2009
-* Write a response to the readings in a new webpage using 1 CSS property you've never experimented with before. Post a link to your blog post below. 
+* Using the [code from class](https://github.com/rebleo/webProduction2019/tree/master/week07/code) - write a response to the readings in a new webpage using 1 CSS property you've never experimented with before and altering the JavaScript to change some CSS styling other than color. Post a link to your blog post below. 
 * Watch: 
   * [Coding Train Chapter 1.1](https://www.youtube.com/watch?v=yPWkPOfnGsw&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) - 13 min
   * [Coding Train Chapter 1.2](https://www.youtube.com/watch?v=MXs1cOlidWs&index=2&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) - 7 min
