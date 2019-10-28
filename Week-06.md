@@ -34,3 +34,4 @@
 * Nia - [Animation](https://fmundergrad.hunter.cuny.edu/~feldern/webpages/week06.html)
 * Christian - [Animation](https://fmundergrad.hunter.cuny.edu/~trivinoc/project/kart/Road.html)
 * Derek - [Animation](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/hw07/index.html)
+* Chris - [Animation](https://fmundergrad.hunter.cuny.edu/~mendezc/medp285_site/Week06/week06.html)
