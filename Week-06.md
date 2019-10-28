@@ -33,3 +33,4 @@
 * Sarah - [Blur Animation](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/projects/animation.html)
 * Nia - [Animation](https://fmundergrad.hunter.cuny.edu/~feldern/webpages/week06.html)
 * Christian - [Animation](https://fmundergrad.hunter.cuny.edu/~trivinoc/project/kart/Road.html)
+* Derek - [Animation](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/hw07/index.html)
