@@ -29,3 +29,4 @@
 * Shellan - [Animation](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/planet.html)
 * Esmeralda - [Animation](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/NewIndex.html)
 * Vivek- [Animation](https://fmundergrad.hunter.cuny.edu/~kumarv/medwebpro/week06.html)
+* Eddie- [Animation](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week6_animationdelay.html)
