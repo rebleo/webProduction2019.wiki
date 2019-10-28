@@ -3,7 +3,7 @@
 * Intro to JavaScript
 * Intro to Creative Coding + p5.js
 
-###### [Week 07 Resources](###### Assignment:)
+###### [Week 07 Resources](https://github.com/rebleo/webProduction2019/tree/master/week07)
 
 ###### Assignment:
 * Read:
