@@ -3,6 +3,7 @@
 * Intro to JavaScript
 * Intro to Creative Coding + p5.js
 
+###### [Week 07 Resources](###### Assignment:)
 
 ###### Assignment:
 * Read:
