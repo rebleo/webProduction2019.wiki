@@ -6,7 +6,7 @@
 ###### [Week 07 Resources](https://github.com/rebleo/webProduction2019/tree/master/week07)
 
 ###### Assignment:
-* Read: [O'Reilly's servers are down. If they don't come back up only read Web 2.0 from the Social Media Reader](http://rmz.nyc/ima752/theory/theSocialMediaReader.pdf)
+* Read: [O'Reilly's servers are down. If they don't come back up only read Web 2.0 from the Social Media Reader](http://oldobjectsnewideas.com/_reading/theSocialMediaReader.pdf)
   * [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reilly, 2005
   * [Web Squared](https://conferences.oreilly.com/web2summit/web2009/public/schedule/detail/10194) - Tim O’Reilly and John Battelle, 2009
 * Write a response to the readings in a new webpage using 1 CSS property you've never experimented with before. Post a link to your blog post below. 
