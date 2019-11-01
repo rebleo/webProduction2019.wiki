@@ -25,3 +25,5 @@
 ###### Student Work:
 
 * Sarah [p5.js artwork](https://editor.p5js.org/sarahjr27/present/I5uqbWoZ0)
+
+* Eddie[p5.js artwork](https://editor.p5js.org/meza93/present/BvTQCEMDK)
