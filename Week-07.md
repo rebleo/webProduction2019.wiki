@@ -29,4 +29,4 @@
 * Eddie[p5.js artwork: Keith Haring "Dog"](https://editor.p5js.org/meza93/present/BvTQCEMDK)
 
 
-* Jessica[p5.js:The Art of Living-Rene Magritte](https://editor.p5js.org/jessica666/present/ajA_EpxHS)
+* Jessica [p5.js:The Art of Living-Rene Magritte](https://editor.p5js.org/jessica666/present/ajA_EpxHS)
