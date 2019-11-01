@@ -26,4 +26,4 @@
 
 * Sarah [p5.js artwork](https://editor.p5js.org/sarahjr27/present/I5uqbWoZ0)
 
-* Eddie[p5.js artwork: Keith Harring "Dog"](https://editor.p5js.org/meza93/present/BvTQCEMDK)
+* Eddie[p5.js artwork: Keith Haring "Dog"](https://editor.p5js.org/meza93/present/BvTQCEMDK)
