@@ -26,7 +26,8 @@
 
 * Sarah [p5.js artwork: Kirby](https://editor.p5js.org/sarahjr27/present/I5uqbWoZ0)
 
-* Eddie[p5.js artwork: Keith Haring "Dog"](https://editor.p5js.org/meza93/present/BvTQCEMDK)
+* Eddie[p5.js artwork: Keith Haring "Dog"](https://editor.p5js.org/meza93/present/BvTQCEMDK) [Web 2.0 Response](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/p5_1.html)
+
 
 
 * Jessica [p5.js:The Art of Living-Rene Magritte](https://editor.p5js.org/jessica666/present/ajA_EpxHS)
