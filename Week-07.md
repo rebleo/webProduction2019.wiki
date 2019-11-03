@@ -30,3 +30,5 @@
 
 
 * Jessica [p5.js:The Art of Living-Rene Magritte](https://editor.p5js.org/jessica666/present/ajA_EpxHS)
+
+* Esmeralda [p5.js artwork: Shapes w/ Starry Night Color Scheme](https://editor.p5js.org/EsmeraldaG/present/dceoCdfMT)
