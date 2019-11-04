@@ -30,7 +30,7 @@
 
 
 
-* Jessica [p5.js:The Art of Living-Rene Magritte](https://editor.p5js.org/jessica666/present/ajA_EpxHS)
+* Jessica [p5.js:The Art of Living-Rene Magritte](https://editor.p5js.org/jessica666/present/ajA_EpxHS)[response](https://fmundergrad.hunter.cuny.edu/~diaoj/webprod/html/week7.html)
 
 * Esmeralda [p5.js artwork: Shapes w/ Starry Night Color Scheme](https://editor.p5js.org/EsmeraldaG/present/dceoCdfMT) | [My Response](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/Week_7.html)
 
