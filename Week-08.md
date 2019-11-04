@@ -9,6 +9,7 @@
 ***
 
 ##### [Week 08 Resources](https://github.com/rebleo/webProduction2019/tree/master/week08)
+* [Native JS Links](https://github.com/rebleo/webProduction2019/blob/master/week08/week08.md)
 * [Coding Train](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 * [Chapter 2.1 - mouseX,mouseY](https://www.youtube.com/watch?v=RnS0YNuLfQQ)
 * [Chapter 2.2 - yr own variables](https://www.youtube.com/watch?v=Bn_B3T_Vbxs&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=4s)
