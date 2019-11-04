@@ -9,8 +9,12 @@
 ***
 
 ##### [Week 08 Resources](https://github.com/rebleo/webProduction2019/tree/master/week08)
-* Coding Train- [Chapter 2.1 - Variables](https://www.youtube.com/watch?v=RnS0YNuLfQQ)
-
+* [Coding Train](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+* [Chapter 2.1 - mouseX,mouseY](https://www.youtube.com/watch?v=RnS0YNuLfQQ)
+* [Chapter 2.2 - yr own variables](https://www.youtube.com/watch?v=Bn_B3T_Vbxs&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=4s)
+* [Chapter 2.3 - objects](https://www.youtube.com/watch?v=-e5h4IGKZRY&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t)
+* [Chapter 2.4 - map()](https://www.youtube.com/watch?v=nicMAoW6u1g&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t)
+* [Chapter 2.5 - random()](https://www.youtube.com/watch?v=nfmV2kuQKwA&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t)
 
 
 ###### Assignment:
