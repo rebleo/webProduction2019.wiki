@@ -42,7 +42,7 @@
 
 * Marc [p5.js Artwork: Link?](https://editor.p5js.org/perezmarc64/present/6AcfcxajV) | [Response](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/week07/index.html)
 
-* Vivek [p5.js artwork:Patrick Star](https://editor.p5js.org/vinnie623/full/IpzIuU9BB)[Response](https://fmundergrad.hunter.cuny.edu/~kumarv/medwebpro/week07.html)
+* Vivek [p5.js artwork:Patrick Star](https://editor.p5js.org/vinnie623/full/IpzIuU9BB)
 
 * Andy [p5.js Art](https://editor.p5js.org/andychen9526/present/cBf8ax6gt)
 
