@@ -2,6 +2,8 @@
 * HTML, CSS + Intro to JS Written Quiz
 * Look at HW
 * More JavaScript
+  * variable scope, etc. in JS
+  * writing functions
 
 ***
 
