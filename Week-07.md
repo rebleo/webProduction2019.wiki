@@ -45,3 +45,5 @@
 * Vivek [p5.js artwork:Patrick Star](https://editor.p5js.org/vinnie623/full/IpzIuU9BB)[Response](https://fmundergrad.hunter.cuny.edu/~kumarv/medwebpro/week07.html)
 
 * Andy [p5.js Art](https://editor.p5js.org/andychen9526/present/cBf8ax6gt)
+
+* Chris [p5.js artwork: Midnight](https://editor.p5js.org/ichrism/present/cHvr-G-ZH)
