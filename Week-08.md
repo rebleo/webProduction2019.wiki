@@ -9,6 +9,7 @@
 ***
 
 ##### [Week 08 Resources](https://github.com/rebleo/webProduction2019/tree/master/week08)
+* Coding Train- [Chapter 2.1 - Variables](https://www.youtube.com/watch?v=RnS0YNuLfQQ)
 
 
 
