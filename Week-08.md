@@ -13,6 +13,10 @@
 
 
 ###### Assignment:
+* Create two websites - one in native javascript + the other a p5.js sketch you get running in the browser. Post a link to each below. 
 * Read:
   * [What is the DOM](https://www.w3.org/TR/DOM-Level-1/introduction.html)
   * [Eloquent JS - DOM](http://eloquentjavascript.net/14_dom.html)
+
+###### JS Experiments:
+* Rebecca - [Native JS](https://github.com/rebleo/webProduction2019/blob/master/week08/code/potato.js) + [My p5 sketch](https://github.com/rebleo/webProduction2019/blob/master/week08/code/sketch.js)
