@@ -7,7 +7,7 @@
 
 ***
 
-##### Resources:
+##### [Week 08 Resources](https://github.com/rebleo/webProduction2019/tree/master/week08)
 
 
 
