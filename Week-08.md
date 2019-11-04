@@ -4,7 +4,7 @@
 * More JavaScript
   * variable scope, etc. in JS
   * writing functions
-
+* Intro to working w/ Libraries
 ***
 
 ##### [Week 08 Resources](https://github.com/rebleo/webProduction2019/tree/master/week08)
