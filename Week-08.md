@@ -1,9 +1,10 @@
 #### Week 9 - Monday November 4
 * HTML, CSS + Intro to JS Written Quiz
 * Look at HW
-* More JavaScript
+* More Native JSJavaScript
   * variable scope, etc. in JS
   * writing functions
+  * event listeners
 * Intro to working w/ Libraries
 ***
 
