@@ -24,7 +24,7 @@
 
 ###### Student Work:
 
-* Sarah [p5.js artwork: Kirby](https://editor.p5js.org/sarahjr27/present/I5uqbWoZ0)
+* Sarah [p5.js artwork: Kirby](https://editor.p5js.org/sarahjr27/present/I5uqbWoZ0) | [Week 7 Response](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/responses/week7.html)
 
 * Eddie[p5.js artwork: Keith Haring "Dog"](https://editor.p5js.org/meza93/present/BvTQCEMDK) [Web 2.0 Response](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/p5_1.html)
 
