@@ -27,3 +27,5 @@
 ###### JS Experiments:
 * Rebecca - [Native JS](https://github.com/rebleo/webProduction2019/blob/master/week08/code/potato.js) + [My p5 sketch](https://github.com/rebleo/webProduction2019/blob/master/week08/code/sketch.js)
 * Esmeralda - [Native JS](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/ChristmasButton.html) + [My p5 sketch](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/Week_8.html)
+
+* Eddie - [p5Sketch](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week08p5Sketch.html)
