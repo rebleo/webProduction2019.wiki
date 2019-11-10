@@ -3,8 +3,5 @@
 
 ***
 
-##### Resources:
-
-
-
 ###### Assignment:
+Begin building your final project. 
