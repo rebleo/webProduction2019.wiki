@@ -1,5 +1,6 @@
 #### Week 10 - Monday November 11
 ###### In Class:
+* Look at + Discuss HW
 * Using local HTTP server to prototype for mobile
 * More on JS Libraries
 * Bootstrap /JQuery pair programming hack-a-thon
