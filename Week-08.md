@@ -33,3 +33,4 @@
 * Marc - [Native JS](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/week08/index.html) | [p5 Sketch](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/week08/otherPage.html)
 * Jessica -[p5sketch](https://fmundergrad.hunter.cuny.edu/~diaoj/webprod/html/week8.html)
 * Nia -[p5 Sketch](https://editor.p5js.org/nfelder217/present/_9v7Knw_f)
+* Shellan - [p5 Sketch] (https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/p5sketch.html) + 
