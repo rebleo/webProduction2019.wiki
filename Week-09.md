@@ -1,5 +1,5 @@
 #### Week 10 - Monday November 11
-###### In Class:
+###### In Class: [Final Project Overview](https://github.com/rebleo/webProduction2019/blob/master/week09/final.pdf)
 * Look at Final Project Examples
 * Look at + Discuss HW
 * More on JS Libraries: [JQuery](https://jquery.com/) + [Bootstrap](https://getbootstrap.com/)
