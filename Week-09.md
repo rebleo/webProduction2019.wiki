@@ -1,9 +1,10 @@
 #### Week 10 - Monday November 11
 ###### In Class:
-* Look at + Discuss HW
 * Look at Final Project Examples
+* Look at + Discuss HW
 * Using local HTTP server to prototype for mobile
-* More on JS Libraries
+* JavaScript Object Notation
+* More on JS Libraries: [JQuery](https://jquery.com/) + [Bootstrap](https://getbootstrap.com/)
 * Bootstrap /JQuery pair programming hack-a-thon
 
 ###### Assignment:
