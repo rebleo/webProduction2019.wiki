@@ -38,7 +38,8 @@
 
 * Haris | [Response](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/index1.html) | [p5.js Artwork](https://fmundergrad.hunter.cuny.edu/~sabovich/webdevsite2019/index.html)
 
-* Nia [p5.js artwork: Mike Wazowski](https://editor.p5js.org/nfelder217/present/cYIlkPhtG)
+* Nia [p5.js artwork: Mike Wazowski](https://editor.p5js.org/nfelder217/present/cYIlkPhtG) - [Response]
+(https://fmundergrad.hunter.cuny.edu/~feldern/webpages/week07.html)
 
 * Marc [p5.js Artwork: Link?](https://editor.p5js.org/perezmarc64/present/6AcfcxajV) | [Response](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/week07/index.html)
 
