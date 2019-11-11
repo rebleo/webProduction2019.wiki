@@ -31,3 +31,4 @@
 * Eddie - [p5Sketch](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/week8sketch.html)
 * Sarah - [Native JS](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/projects/week8.html) + [p5 sketch](https://editor.p5js.org/sarahjr27/present/_Ng9TNNu_) + [p5 sketch on browser, which doesn't work](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/projects/week8-sketch.html)
 * Marc - [Native JS](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/week08/index.html) | [p5 Sketch](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/week08/otherPage.html)
+* Jessica -[p5sketch](https://fmundergrad.hunter.cuny.edu/~diaoj/webprod/html/week8.html)
