@@ -3,7 +3,7 @@
 * Look at Final Project Examples
 * Look at + Discuss HW
 * Using local HTTP server to prototype for mobile
-* JavaScript Object Notation
+* Objects in JS + JavaScript Object Notation (JSON)
 * More on JS Libraries: [JQuery](https://jquery.com/) + [Bootstrap](https://getbootstrap.com/)
 * Bootstrap /JQuery pair programming hack-a-thon
 
