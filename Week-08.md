@@ -32,7 +32,7 @@
 * Sarah - [Native JS](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/projects/week8.html) + [p5 sketch](https://editor.p5js.org/sarahjr27/present/_Ng9TNNu_) + [p5 sketch on browser, which doesn't work](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/projects/week8-sketch.html)
 * Marc - [Native JS](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/week08/index.html) | [p5 Sketch](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/week08/otherPage.html)
 * Jessica- [js](https://fmundergrad.hunter.cuny.edu/~diaoj/webprod/html/week8pt2.html) [p5sketch](https://fmundergrad.hunter.cuny.edu/~diaoj/webprod/html/week8.html)
-* Nia -[p5 Sketch](https://editor.p5js.org/nfelder217/present/_9v7Knw_f)
+* Nia -[p5 Sketch](https://editor.p5js.org/nfelder217/present/_9v7Knw_f)[Native JS](https://fmundergrad.hunter.cuny.edu/~feldern/webpages/week08.html)
 * Shellan -[Native JS](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/stars.html) | [p5 Sketch](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/p5sketch.html) 
 * Andy [Week 8](https://fmundergrad.hunter.cuny.edu/~chena/medp285/week08.html) & [p5.js Sketch](https://fmundergrad.hunter.cuny.edu/~chena/medp285/p5sketch.html)
 * Derek [Week 8](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/hw09/index.html) & [p5.js Sketch](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/hw09/p5/index.html)
