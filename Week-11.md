@@ -1,6 +1,5 @@
 #### Week 12 - Monday November 25
-###### In Class:
-* 
+* Look at HW
 
 ***
 
