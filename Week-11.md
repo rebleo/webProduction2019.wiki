@@ -1,5 +1,8 @@
 #### Week 12 - Monday November 25
 * Look at HW
+* Yr Data + You
+* Using local HTTP server to prototype for mobile
+
 
 ***
 
