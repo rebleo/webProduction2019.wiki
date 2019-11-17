@@ -1,8 +1,10 @@
 #### Week 11 - Monday November 18
 * Final Project Proposal Presentations
 * Yr Data + You
-* Objects in JS + JavaScript Object Notation (JSON)
 * Using local HTTP server to prototype for mobile
+* Objects in JS + JavaScript Object Notation (JSON)
+* JS Time Functions
+
 
 ***
 ###### Resources:
