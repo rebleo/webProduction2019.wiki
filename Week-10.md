@@ -1,7 +1,5 @@
 #### Week 11 - Monday November 18
 * Final Project Proposal Presentations
-* Yr Data + You
-* Using local HTTP server to prototype for mobile
 * Objects in JS + JavaScript Object Notation (JSON)
 * JS Time Functions
 
@@ -12,5 +10,4 @@
 * [Week 10 Links](https://github.com/rebleo/webProduction2019/blob/master/week10/week10.md)
 ###### Assignment:
 * Read - [FB Data - What to Look for +  How to Find It](https://www.wired.com/story/download-facebook-data-how-to-read/) - Louise Matsakis, March 2018
-* Code - 
-* Begin building your final project. 
+* Code - Begin building your final project. Come to class next week ready to show the beginning phase of the site. This means, creating the project locally on your machine + prototyping using an HTTP server. It also means begin the process of taking notes on your project. Make note and keep track of sources you have implemented or want to implement. Take screenshots of issues you encounter. You will draw on these materials in your final presentation. 
