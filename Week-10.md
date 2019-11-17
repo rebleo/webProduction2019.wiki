@@ -10,4 +10,5 @@
 * [Week 10 Links](https://github.com/rebleo/webProduction2019/blob/master/week10/week10.md)
 ###### Assignment:
 * Read - [FB Data - What to Look for +  How to Find It](https://www.wired.com/story/download-facebook-data-how-to-read/) - Louise Matsakis, March 2018
-Begin building your final project. 
+* Code - 
+* Begin building your final project. 
