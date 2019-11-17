@@ -1,5 +1,6 @@
 #### Week 11 - Monday November 18
 * Final Project Proposal Presentations
+* Looking at your data...
 * Objects in JS + JavaScript Object Notation (JSON)
 * JS Time Functions
 
