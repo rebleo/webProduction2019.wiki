@@ -4,3 +4,4 @@
 * [Nia](https://docs.google.com/presentation/d/1QmKpZ5nL3dt5ZpCtUyASsqi4kJ1UY_7UcYXnYZ5oshg/edit?usp=sharing)
 * [Haris](https://fmundergrad.hunter.cuny.edu/~sabovich/finalprojectproposal/index.html)
 * [Andy](https://docs.google.com/presentation/d/1KsenD0rEWkh31E4LMVTVzLKurlRq3F2QYRE0egbkfKA/edit?usp=sharing)
+* [Chris](https://docs.google.com/presentation/d/1EYWa7EorQbQ6CxZrSckQq2HeuWrDyQDB81VsUfJI1-0/edit#slide=id.p)
