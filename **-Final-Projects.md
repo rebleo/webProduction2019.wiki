@@ -7,3 +7,4 @@
 * [Chris](https://docs.google.com/presentation/d/1EYWa7EorQbQ6CxZrSckQq2HeuWrDyQDB81VsUfJI1-0/edit#slide=id.p)
 * [Eddie](https://1drv.ms/p/s!Ap9iSnm_AU_JoyCh9Th3d5322JZp?e=8EwnfV)
 * [Esmeralda](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/Week_9.html)
+* [Derek](https://docs.google.com/presentation/d/1DhFn8QkrWuUnjFHPq3EkY3tuurTkvKovwR0368BNsAs/edit#slide=id.p)
