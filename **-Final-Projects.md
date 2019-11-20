@@ -9,3 +9,4 @@
 * [Esmeralda](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/Week_9.html)
 * [Derek](https://docs.google.com/presentation/d/1DhFn8QkrWuUnjFHPq3EkY3tuurTkvKovwR0368BNsAs/edit#slide=id.p)
 * [Shellan](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/FinalProposal.pdf)
+* [Vivek](https://drive.google.com/file/d/1ptl6-Q8NiTU3viul7ly744Xpdhbn3CcZ/view)
