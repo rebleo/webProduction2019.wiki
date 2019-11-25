@@ -1,6 +1,7 @@
 #### Week 12 - Monday November 25
 * Look at HW
-* Yr Data + You
+* User Data
+  * Geolocation
 
 
 ***
