@@ -1,7 +1,7 @@
 #### Week 12 - Monday November 25
 * Look at HW
-* User input
-* User Data
+* Review - User input w/ JQuery
+* Getting User Data
   * Geolocation
 
 ***
