@@ -13,7 +13,7 @@
 * Read - [FB Data - What to Look for +  How to Find It](https://www.wired.com/story/download-facebook-data-how-to-read/) - Louise Matsakis, March 2018
 * Code - Begin building your final project. Come to class next week ready to show the beginning phase of the site. This means, creating the project locally on your machine + prototyping using an HTTP server. It also means begin the process of taking notes on your project. Keep track of sources (MDN documentation, tutorials you find, this could also be links from this class site) you have implemented or want to implement. Take screenshots of issues you encounter. You will draw on these materials in your final presentation. 
 
-* [Sarah](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/final/finalv1.1.html#about)
+* [Sarah](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/final/finalv1.1.html)
 *  [Haris](https://fmundergrad.hunter.cuny.edu/~sabovich/securepass/home.html)
 * Eddie - [Final 1.0](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/final_1.0/JordanHomepage.html)
 * [Derek](https://fmundergrad.hunter.cuny.edu/~chongd/medp285/final/index.html)
