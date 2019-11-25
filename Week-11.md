@@ -4,10 +4,9 @@
 * User Data
   * Geolocation
 
-
 ***
 ###### Final Project Technical Requirements:
-* 
+* A Design Plan w/ at least three different CSS style sheets
 
 
 ###### Assignment:
