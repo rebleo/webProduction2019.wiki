@@ -9,6 +9,7 @@
 ###### Final Project Technical Requirements:
 * All Unique Assets. If you want to use a "found object" you must manipulate it in some way to make it yr own. 
 * A Design Plan w/ at least three different CSS style sheets
+* The use of at least one ID + three Classes 
 * All Pages must be responsive. Including
   * Meta Viewport Tag
   * Flex or Grid Display (or a library that does this)
