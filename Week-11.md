@@ -1,6 +1,6 @@
 #### Week 12 - Monday November 25
 * Look at HW
-* Readymades + Found Objects + the Web...
+* Readymades, Found Objects, Appropriation + the Web...
 * Review - User input w/ JQuery
 * Getting User Data
   * Geolocation
