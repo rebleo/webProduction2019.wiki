@@ -14,6 +14,7 @@
   * Meta Viewport Tag
   * Flex or Grid Display (or a library that does this)
 * At least two JS Events + on callback function you author yourself.
+* Unique favio icon!!
 
 
 ###### Assignment:
