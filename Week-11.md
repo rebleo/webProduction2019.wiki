@@ -1,6 +1,6 @@
 #### Week 12 - Monday November 25
 * Look at HW
-* What is a found object
+* What is a found object?
 * Review - User input w/ JQuery
 * Getting User Data
   * Geolocation
