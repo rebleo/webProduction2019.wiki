@@ -1,4 +1,4 @@
-##### Final Project Presentations are due at the top of class on Monday December 16th. + Final Project Sites - final iteration are due - linked below here - on Thursday December 16th at 11:59 pm.
+#### Final Project Presentations are due at the top of class on Monday December 16th. + Final Project Sites - final iteration are due - linked below here - on Thursday December 16th at 11:59 pm.
 You should be nearly finished your project site at the time of your presentation. These extra days are for final adjustments and/or if something is broken at the time of your presentation.
 ##### [Final Project](https://github.com/rebleo/webProduction2019/blob/master/week09/final.pdf):
 * Sarah - [Proposal](https://docs.google.com/presentation/d/1LcggpzHoKEova3R8NAQgPLFEubsIddM0AZiAlRs1qQA/edit#slide=id.p), [Final Presentation], [My Great Web App]
