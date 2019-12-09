@@ -1,4 +1,4 @@
-##### Final Project Proposal Presentations:
+##### [Final Project](https://github.com/rebleo/webProduction2019/blob/master/week09/final.pdf) Proposal Presentations:
 * Sarah - [Proposal](https://docs.google.com/presentation/d/1LcggpzHoKEova3R8NAQgPLFEubsIddM0AZiAlRs1qQA/edit#slide=id.p), [Final Presentation], [My Great Web App]
 * [jessica](https://docs.google.com/presentation/d/1UubMnuhQG_1FaucC8U-m2DDhOF5-qEWFWM3mvBJdKQI/edit#slide=id.g756513d0a6_0_0)
 * [Nia](https://docs.google.com/presentation/d/1QmKpZ5nL3dt5ZpCtUyASsqi4kJ1UY_7UcYXnYZ5oshg/edit?usp=sharing)
