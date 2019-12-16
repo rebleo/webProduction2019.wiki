@@ -1,7 +1,7 @@
 #### Final Project Presentations are due at the top of class on Monday December 16th. + Final Project Sites - final iteration are due - linked below here - on Thursday December 16th at 11:59 pm.
 You should be nearly finished your project site at the time of your presentation. These extra days are for final adjustments and/or if something is broken at the time of your presentation.
 ##### [Final Project](https://github.com/rebleo/webProduction2019/blob/master/week09/final.pdf):
-* Sarah - [Proposal](https://docs.google.com/presentation/d/1LcggpzHoKEova3R8NAQgPLFEubsIddM0AZiAlRs1qQA/edit#slide=id.p), [Final Presentation], [My Great Web App]
+* Sarah - [Final Proposal](https://docs.google.com/presentation/d/1LcggpzHoKEova3R8NAQgPLFEubsIddM0AZiAlRs1qQA/edit#slide=id.p), [Final Presentation](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/final/playertwo.pdf), [Player Two](https://fmundergrad.hunter.cuny.edu/~romans/webproduction1/final/playertwo.html)
 * jessica - [Final Project Proposal](https://docs.google.com/presentation/d/1UubMnuhQG_1FaucC8U-m2DDhOF5-qEWFWM3mvBJdKQI/edit#slide=id.g756513d0a6_0_0), [Final Project Presentation], [FINAL PROJECT SITE]
 * [Nia][Final Project Proposal],[Final Project Presentation]
 * Haris - [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~sabovich/finalprojectproposal/index.html), [Final Project Presentation](https://fmundergrad.hunter.cuny.edu/~sabovich/securepass/finalprojectpresentation/assets/player/KeynoteDHTMLPlayer.html#0), [FINAL PROJECT SITE](https://fmundergrad.hunter.cuny.edu/~sabovich/securepass/home.html)
