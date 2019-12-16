@@ -12,3 +12,4 @@ You should be nearly finished your project site at the time of your presentation
 * [Derek](https://docs.google.com/presentation/d/1DhFn8QkrWuUnjFHPq3EkY3tuurTkvKovwR0368BNsAs/edit#slide=id.p)
 * Shellan - [Final Proposal](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/FinalProposal.pdf), [Final Project Presentation], [FINAL PROJECT SITE]
 * [Vivek](https://drive.google.com/file/d/1ptl6-Q8NiTU3viul7ly744Xpdhbn3CcZ/view)
+* Marc [Final Proposal](https://fmundergrad.hunter.cuny.edu/~perezm/medp285/week09/index.html) 
