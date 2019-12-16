@@ -7,7 +7,7 @@ You should be nearly finished your project site at the time of your presentation
 * Haris - [Final Project Proposal](https://fmundergrad.hunter.cuny.edu/~sabovich/finalprojectproposal/index.html), [Final Project Presentation](https://fmundergrad.hunter.cuny.edu/~sabovich/securepass/finalprojectpresentation/assets/player/KeynoteDHTMLPlayer.html#0), [FINAL PROJECT SITE](https://fmundergrad.hunter.cuny.edu/~sabovich/securepass/home.html)
 * [Andy](https://docs.google.com/presentation/d/1KsenD0rEWkh31E4LMVTVzLKurlRq3F2QYRE0egbkfKA/edit?usp=sharing)
 * [Chris](https://docs.google.com/presentation/d/1EYWa7EorQbQ6CxZrSckQq2HeuWrDyQDB81VsUfJI1-0/edit#slide=id.p)
-* Eddie[Proposal](https://1drv.ms/p/s!Ap9iSnm_AU_JoyCh9Th3d5322JZp?e=8EwnfV)[Final Presentation](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/finalpresentation.pdf)[Final Project](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/webdev_final/jordanhomepage_final.html)
+* Eddie[Proposal](https://1drv.ms/p/s!Ap9iSnm_AU_JoyCh9Th3d5322JZp?e=8EwnfV) [Final Presentation](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/finalpresentation.pdf) [Final Project](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/webdev_final/jordanhomepage_final.html)
 * [Esmeralda](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/Week_9.html)
 * [Derek](https://docs.google.com/presentation/d/1DhFn8QkrWuUnjFHPq3EkY3tuurTkvKovwR0368BNsAs/edit#slide=id.p)
 * Shellan - [Final Proposal](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/FinalProposal.pdf), [Final Project Presentation], [FINAL PROJECT SITE]
