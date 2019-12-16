@@ -8,7 +8,7 @@ You should be nearly finished your project site at the time of your presentation
 * [Andy](https://docs.google.com/presentation/d/1KsenD0rEWkh31E4LMVTVzLKurlRq3F2QYRE0egbkfKA/edit?usp=sharing)
 * [Chris](https://docs.google.com/presentation/d/1EYWa7EorQbQ6CxZrSckQq2HeuWrDyQDB81VsUfJI1-0/edit#slide=id.p)
 * Eddie [Proposal](https://1drv.ms/p/s!Ap9iSnm_AU_JoyCh9Th3d5322JZp?e=8EwnfV) [Final Presentation](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/finalpresentation.pdf) [Final Project](https://fmundergrad.hunter.cuny.edu/~mezae/medp_285/webdev_final/jordanhomepage_final.html)
-* Esmeralda [Proposal](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/Week_9.html)
+* Esmeralda [Proposal](https://fmundergrad.hunter.cuny.edu/~gonzaleze/blog/Week_9.html) [Final Website](https://fmundergrad.hunter.cuny.edu/~gonzaleze/FinalProject/TheVaultHome.html) 
 * [Derek](https://docs.google.com/presentation/d/1DhFn8QkrWuUnjFHPq3EkY3tuurTkvKovwR0368BNsAs/edit#slide=id.p)
 * Shellan - [Final Proposal](https://fmundergrad.hunter.cuny.edu/~wards/webproduction285/FinalProposal.pdf), [Final Project Presentation], [FINAL PROJECT SITE]
 * [Vivek](https://drive.google.com/file/d/1ptl6-Q8NiTU3viul7ly744Xpdhbn3CcZ/view)
